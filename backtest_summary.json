@@ -6,7 +6,7 @@
     ],
     "validate": [
       "2026-05-27",
-      "2026-11-30"
+      "2026-11-27"
     ]
   },
   "params_used": {
@@ -47,19 +47,19 @@
   "validate": {
     "trades": 11,
     "win_rate": 63.6,
-    "avg_win": 7127.0,
-    "avg_loss": -52.0,
-    "profit_factor": 237.57,
-    "expectancy_R": 0.334,
-    "avg_hold_days": 7.7,
-    "total_return_pct": 8.0,
-    "annualized_pct": 16.5,
+    "avg_win": 3470.0,
+    "avg_loss": -1302.0,
+    "profit_factor": 4.66,
+    "expectancy_R": 0.059,
+    "avg_hold_days": 6.8,
+    "total_return_pct": 5.0,
+    "annualized_pct": 10.2,
     "max_drawdown_pct": -1.8
   },
   "validate_exit_breakdown": {
     "end of test": {
       "n": 10,
-      "avg_R": 0.47
+      "avg_R": 0.16
     },
     "stop": {
       "n": 1,
