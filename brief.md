@@ -2,7 +2,7 @@
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
 Nifty 26150.6 · 50DMA 23720.8 · 200DMA 24005.2 · 1M +15.2%
-**Breadth:** 60.1% of universe above 50-DMA (Broad participation) · A/D 222/133
+**Breadth:** 60.0% of universe above 50-DMA (Broad participation) · A/D 222/132
 **Flows:** FII ₹+6,305 cr today (+23,935 cr 5-day) · DII ₹-2,306 cr
 
 **Indices:** NIFTY 50 26,150.6 (+2.1%) · BANK NIFTY 64,787.1 (+2.8%) · NIFTY REALTY 985.1 (+2.7%) · NIFTY PSU BANK 9,747.8 (+2.7%) · NIFTY IT 33,443.8 (+2.1%) · NIFTY METAL 11,990.3 (+0.9%)
@@ -15,7 +15,7 @@ _Claude web-research on the day's 37 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Fast Moving Consumer Goods (+27.4%) · Textiles (+14.2%) · Healthcare (+7.5%) · Realty (+2.5%)
+**Leading sectors:** Fast Moving Consumer Goods (+27.4%) · Textiles (+14.2%) · Healthcare (+7.9%) · Realty (+2.5%)
 
 ## ✅ Strong Buy (12)
 - **PHOENIXLTD** (Realty · Mid cap) — score 100, Breakout — new 20-day high on 2.6× volume. Entry ₹2331.6 · Stop ₹2152.8 · Target ₹2689.3 · Risk/sh ₹178.8
@@ -43,7 +43,7 @@ _Claude web-research on the day's 37 quant-flagged movers. Research assistance, 
 - **SUNPHARMA** (Healthcare · Large cap) — score 70, Breakout — new 20-day high on 1.8× volume. Entry ₹1970.0 · Stop ₹1861.7 · Target ₹2186.6 · Risk/sh ₹108.3
 - **TORNTPHARM** (Healthcare · Large cap) — score 70, Breakout — new 20-day high on 1.7× volume. Entry ₹5034.0 · Stop ₹4781.0 · Target ₹5540.0 · Risk/sh ₹253.0
 
-## 👀 Watchlist (166)
+## 👀 Watchlist (165)
 BANKBARODA · LAURUSLABS · WOCKPHARMA · DIVISLAB · PRESTIGE · BANKINDIA · WELSPUNLIV · BEML · ABDL · AUROPHARMA · DLF · NAVINFLUOR · GLAND · GLENMARK · KOTAKBANK · ACE · HDFCBANK · ICICIBANK · MEESHO · ASAHIINDIA · HINDUNILVR · ANTHEM · HDFCLIFE · MOTILALOFS · SBILIFE …
 
 ## 📌 Position reminders (check Trade log tab)
