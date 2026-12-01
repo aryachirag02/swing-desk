@@ -46,20 +46,20 @@
   },
   "validate": {
     "trades": 11,
-    "win_rate": 45.5,
-    "avg_win": 6904.0,
-    "avg_loss": -17.0,
-    "profit_factor": 338.42,
-    "expectancy_R": 0.232,
+    "win_rate": 63.6,
+    "avg_win": 7127.0,
+    "avg_loss": -52.0,
+    "profit_factor": 237.57,
+    "expectancy_R": 0.334,
     "avg_hold_days": 7.7,
-    "total_return_pct": 6.5,
-    "annualized_pct": 13.3,
+    "total_return_pct": 8.0,
+    "annualized_pct": 16.5,
     "max_drawdown_pct": -1.8
   },
   "validate_exit_breakdown": {
     "end of test": {
       "n": 10,
-      "avg_R": 0.36
+      "avg_R": 0.47
     },
     "stop": {
       "n": 1,
