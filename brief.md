@@ -10,8 +10,8 @@ Nifty 25670.0 · 50DMA 23822.3 · 200DMA 24006.3 · 1M +11.3%
 **Index F&O (dip-buy):** NIFTY 50 RSI2=29 → no setup · BANK NIFTY RSI2=38 → no setup
 
 ---
-# Market intelligence — 2026-11-30
-_Claude web-research on the day's 37 quant-flagged movers. Research assistance, NOT validated signals — verify before any long-term buy._
+# Market intelligence — 2026-12-02
+_Claude web-research on the day's 33 quant-flagged movers. Research assistance, NOT validated signals — verify before any long-term buy._
 
 
 
