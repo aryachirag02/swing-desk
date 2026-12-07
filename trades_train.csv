@@ -16,37 +16,37 @@ JKCEMENT.NS,Construction Materials,2025-04-25,2025-07-21,5229.9,6392.21,24,60,ti
 ANURAS.NS,Chemicals,2025-04-25,2025-07-21,854.8,1158.03,112,60,time stop,green,33961.0,3.37
 KIRLOSBROS.NS,Capital Goods,2025-06-24,2025-07-21,1909.34,2079.41,1,19,stop,green,170.0,1.04
 HEGAM.NS,Capital Goods,2025-07-18,2025-07-25,553.88,510.24,259,5,stop,green,-11304.0,-1.0
-RRKABEL.NS,Capital Goods,2025-07-18,2025-07-28,1477.08,1353.62,87,6,stop,green,-10740.0,-1.0
-BOSCHLTD.NS,Automobile and Auto Components,2025-07-08,2025-08-07,35275.92,37697.39,1,22,stop,green,2421.0,1.23
+RRKABEL.NS,Capital Goods,2025-07-18,2025-07-28,1477.08,1353.63,87,6,stop,green,-10740.0,-1.0
+ZFCVINDIA.NS,Automobile and Auto Components,2025-07-25,2025-08-01,2246.4,2149.7,58,5,score decay,green,-5608.0,-0.66
+BOSCHLTD.NS,Automobile and Auto Components,2025-07-08,2025-08-07,35275.93,37697.39,1,22,stop,green,2421.0,1.23
 AMBUJACEM.NS,Construction Materials,2025-07-22,2025-08-07,611.97,584.24,88,12,stop,green,-2440.0,-1.0
 SHYAMMETL.NS,Capital Goods,2025-07-25,2025-08-28,946.1,901.93,2,22,score decay,green,-88.0,-0.76
 INDIGO.NS,Services,2025-07-01,2025-08-29,5952.44,5646.0,19,41,score decay,green,-5822.0,-0.82
-ZFCVINDIA.NS,Automobile and Auto Components,2025-07-25,2025-09-05,2246.4,2246.4,58,28,stop,green,0.0,0.0
 ECLERX.NS,Services,2025-07-18,2025-09-24,1846.51,2031.93,77,46,stop,green,14277.0,1.27
 DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.68,2264.32,93,45,stop,green,711.0,0.06
 HDFCAMC.NS,Financial Services,2025-07-17,2025-10-01,2633.65,2718.3,54,52,score decay,green,4571.0,0.57
 PVRINOX.NS,Media Entertainment & Publication,2025-07-22,2025-10-17,1035.0,1092.6,160,60,time stop,green,9216.0,0.82
 MOTILALOFS.NS,Financial Services,2025-10-14,2025-10-29,1000.47,1000.47,153,10,stop,green,0.0,0.0
-ATHERENERG.NS,Automobile and Auto Components,2025-10-17,2025-10-30,680.0,680.0,135,8,stop,green,0.0,0.0
-IDEA.NS,Telecommunication,2025-10-27,2025-10-30,9.62,8.62,1,3,stop,green,-1.0,-1.0
+ATHERENERG.NS,Automobile and Auto Components,2025-10-17,2025-10-30,680.0,680.0,134,8,stop,green,0.0,0.0
+IDEA.NS,Telecommunication,2025-10-27,2025-10-30,9.62,8.62,10,3,stop,green,-10.0,-1.0
 CEATLTD.NS,Automobile and Auto Components,2025-10-17,2025-11-07,3672.51,3873.56,47,13,stop,green,9449.0,0.83
-ABDL.NS,Fast Moving Consumer Goods,2025-10-23,2025-11-11,604.57,604.57,1,12,stop,green,0.0,0.0
-TATASTEEL.NS,Metals & Mining,2025-10-29,2025-11-14,179.96,171.34,6,11,stop,green,-52.0,-1.0
-SAGILITY.NS,Information Technology,2025-10-30,2025-11-14,53.15,47.73,11,10,stop (gap),green,-60.0,-1.41
-JSWSTEEL.NS,Metals & Mining,2025-10-30,2025-11-21,1201.0,1141.1,76,15,stop,green,-4552.0,-1.0
-SAIL.NS,Metals & Mining,2025-11-11,2025-11-21,142.41,131.81,137,8,stop,green,-1451.0,-1.0
-SONACOMS.NS,Automobile and Auto Components,2025-10-15,2025-12-09,450.03,476.21,347,37,score decay,green,9087.0,0.79
-BHARTIARTL.NS,Telecommunication,2025-10-21,2025-12-11,2026.3,2026.3,106,35,stop,green,0.0,0.0
-CUPID.NS,Fast Moving Consumer Goods,2025-11-17,2026-01-02,63.0,93.21,24,33,stop,green,725.0,4.11
-RELIANCE.NS,Oil Gas & Consumable Fuels,2025-11-21,2026-01-06,1533.91,1500.66,68,31,score decay,green,-2261.0,-0.65
-BSOFT.NS,Information Technology,2025-12-04,2026-01-06,411.95,411.95,1,22,stop,green,0.0,0.0
-AVANTIFEED.NS,Fast Moving Consumer Goods,2026-01-02,2026-01-08,870.58,800.08,2,4,stop,green,-141.0,-1.0
-LTF.NS,Financial Services,2025-10-14,2026-01-09,265.27,296.65,671,60,time stop,green,21054.0,1.85
-MCX.NS,Financial Services,2025-10-14,2026-01-09,1798.39,2185.64,97,60,time stop,green,37563.0,3.3
-MSUMI.NS,Automobile and Auto Components,2026-01-06,2026-01-09,52.04,47.64,1984,3,stop,green,-8741.0,-1.0
-NMDC.NS,Metals & Mining,2026-01-08,2026-01-09,82.63,77.95,19,1,stop,green,-89.0,-1.0
-CUB.NS,Financial Services,2025-10-29,2026-01-12,178.33,199.92,852,51,stop,green,18397.0,1.56
-PFOCUS.NS,Media Entertainment & Publication,2025-12-09,2026-01-20,188.47,211.72,588,29,stop,green,13673.0,1.12
-HINDCOPPER.NS,Metals & Mining,2025-12-15,2026-01-30,379.95,697.7,66,32,stop,green,20972.0,8.73
-HINDALCO.NS,Metals & Mining,2025-12-15,2026-02-02,847.53,901.0,288,33,stop (gap),green,15400.0,1.24
-INDUSTOWER.NS,Telecommunication,2025-11-07,2026-02-03,382.12,422.64,427,60,time stop,green,17304.0,1.47
+ABDL.NS,Fast Moving Consumer Goods,2025-10-23,2025-11-11,604.57,604.57,3,12,stop,green,0.0,0.0
+TATASTEEL.NS,Metals & Mining,2025-10-29,2025-11-14,179.96,171.34,10,11,stop,green,-86.0,-1.0
+SAGILITY.NS,Information Technology,2025-10-30,2025-11-14,53.15,47.73,22,10,stop (gap),green,-119.0,-1.41
+JSWSTEEL.NS,Metals & Mining,2025-10-30,2025-11-21,1201.0,1141.1,75,15,stop,green,-4492.0,-1.0
+SAIL.NS,Metals & Mining,2025-11-11,2025-11-21,142.41,131.81,148,8,stop,green,-1568.0,-1.0
+DOMS.NS,Fast Moving Consumer Goods,2025-11-17,2025-11-21,2620.65,2515.03,1,4,score decay,green,-106.0,-0.66
+SONACOMS.NS,Automobile and Auto Components,2025-10-15,2025-12-09,450.03,476.21,345,37,score decay,green,9035.0,0.79
+BHARTIARTL.NS,Telecommunication,2025-10-21,2025-12-11,2026.3,2026.3,105,35,stop,green,0.0,0.0
+CUPID.NS,Fast Moving Consumer Goods,2025-11-17,2026-01-02,63.0,93.21,2,33,stop,green,60.0,4.11
+RELIANCE.NS,Oil Gas & Consumable Fuels,2025-11-21,2026-01-06,1533.91,1500.66,70,31,score decay,green,-2327.0,-0.65
+LTF.NS,Financial Services,2025-10-14,2026-01-09,265.27,296.65,668,60,time stop,green,20960.0,1.85
+MCX.NS,Financial Services,2025-10-14,2026-01-09,1798.39,2185.64,96,60,time stop,green,37176.0,3.3
+MSUMI.NS,Automobile and Auto Components,2026-01-06,2026-01-09,52.04,47.64,2019,3,stop,green,-8896.0,-1.0
+CUB.NS,Financial Services,2025-10-29,2026-01-12,178.33,199.92,848,51,stop,green,18311.0,1.56
+WIPRO.NS,Information Technology,2025-12-04,2026-01-19,246.74,242.88,1,31,stop (gap),green,-4.0,-0.41
+PFOCUS.NS,Media Entertainment & Publication,2025-12-09,2026-01-20,188.47,211.72,585,29,stop,green,13603.0,1.12
+HINDCOPPER.NS,Metals & Mining,2025-12-15,2026-01-30,379.95,697.7,62,32,stop,green,19701.0,8.73
+NATIONALUM.NS,Metals & Mining,2026-01-05,2026-01-30,321.02,379.33,1,18,stop,green,58.0,2.64
+HINDALCO.NS,Metals & Mining,2025-12-15,2026-02-02,847.53,901.0,287,33,stop (gap),green,15346.0,1.24
+INDUSTOWER.NS,Telecommunication,2025-11-07,2026-02-03,382.12,422.64,426,60,time stop,green,17264.0,1.47
