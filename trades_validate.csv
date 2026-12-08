@@ -1,9 +1,9 @@
 ticker,sector,entry_date,exit_date,entry,exit,qty,bars,reason,regime,pnl,r_mult
 CUPID.NS,Fast Moving Consumer Goods,2026-11-13,2026-11-17,388.9,357.3,325,2,stop,green,-10269.0,-1.0
-DLF.NS,Realty,2026-11-13,2026-12-07,767.0,767.0,270,15,end of test,green,0.0,0.0
-PRESTIGE.NS,Realty,2026-11-13,2026-12-07,1687.4,1752.8,93,15,end of test,green,6082.0,0.6
-EMCURE.NS,Healthcare,2026-11-13,2026-12-07,2325.0,2325.0,64,15,end of test,green,0.0,0.0
-PHOENIXLTD.NS,Realty,2026-11-13,2026-12-07,2300.0,2200.0,77,15,end of test,green,-7700.0,-0.75
-HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-07,504.75,542.4,279,14,end of test,green,10504.0,1.03
-ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-07,295.15,304.5,638,13,end of test,green,5965.0,0.69
-MSUMI.NS,Automobile and Auto Components,2026-11-20,2026-12-07,41.75,40.51,1,10,end of test,green,-1.0,-0.56
+DLF.NS,Realty,2026-11-13,2026-12-08,767.0,803.55,270,16,end of test,green,9868.0,0.96
+PRESTIGE.NS,Realty,2026-11-13,2026-12-08,1687.4,1789.0,93,16,end of test,green,9449.0,0.92
+EMCURE.NS,Healthcare,2026-11-13,2026-12-08,2325.0,2216.5,64,16,end of test,green,-6944.0,-0.68
+PHOENIXLTD.NS,Realty,2026-11-13,2026-12-08,2300.0,2273.0,77,16,end of test,green,-2079.0,-0.2
+HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-08,504.75,539.95,279,15,end of test,green,9821.0,0.96
+ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-08,295.15,301.8,637,14,end of test,green,4236.0,0.49
+MSUMI.NS,Automobile and Auto Components,2026-11-20,2026-12-08,41.75,40.96,2,11,end of test,green,-2.0,-0.36
