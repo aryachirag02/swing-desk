@@ -1,7 +1,7 @@
 ticker,sector,entry_date,exit_date,entry,exit,qty,bars,reason,regime,pnl,r_mult
 LTF.NS,Financial Services,2025-04-24,2025-04-28,175.35,158.5,911,2,stop (gap),green,-15354.0,-1.53
 GODFRYPHLP.NS,Fast Moving Consumer Goods,2025-04-24,2025-05-09,2601.28,2585.13,46,10,stop (gap),green,-743.0,-0.08
-UNITDSPR.NS,Fast Moving Consumer Goods,2025-04-24,2025-05-09,1556.46,1483.51,137,10,stop,green,-9994.0,-1.0
+UNITDSPR.NS,Fast Moving Consumer Goods,2025-04-24,2025-05-09,1556.46,1483.52,137,10,stop,green,-9994.0,-1.0
 JKCEMENT.NS,Construction Materials,2025-04-25,2025-05-09,5229.9,4889.98,8,9,stop (gap),green,-2719.0,-1.04
 GABRIEL.NS,Automobile and Auto Components,2025-05-13,2025-06-17,616.17,591.86,175,25,score decay,green,-4254.0,-0.42
 PRIVISCL.NS,Chemicals,2025-05-09,2025-06-19,2086.62,2118.18,45,29,stop,green,1420.0,0.15
