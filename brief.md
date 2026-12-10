@@ -2,7 +2,7 @@
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
 Nifty 25963.3 · 50DMA 24073.7 · 200DMA 24007.0 · 1M +3.7%
-**Breadth:** 61.4% of universe above 50-DMA (Broad participation) · A/D 150/167
+**Breadth:** 61.6% of universe above 50-DMA (Broad participation) · A/D 149/167
 **Flows:** FII ₹+3,412 cr today (-5,302 cr 5-day) · DII ₹-654 cr
 
 **Indices:** NIFTY 50 25,963.3 (+0.1%) · BANK NIFTY 64,295.9 (+0.2%) · NIFTY PSU BANK 9,798.7 (+1.4%) · NIFTY PHARMA 30,392.1 (+0.3%) · NIFTY INFRA 9,437.7 (-0.2%) · NIFTY METAL 11,938.5 (-0.5%)
@@ -15,7 +15,7 @@ _Claude web-research on the day's 32 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Fast Moving Consumer Goods (+42.5%) · Textiles (+10.4%) · Consumer Services (+3.5%) · Chemicals (+3.2%)
+**Leading sectors:** Fast Moving Consumer Goods (+42.5%) · Textiles (+10.4%) · Chemicals (+3.8%) · Consumer Services (+3.5%)
 
 ## ✅ Strong Buy (16)
 - **ETERNAL** (Consumer Services · Large cap) — score 94, Breakout — new 20-day high on 3.3× volume. Entry ₹402.4 · Stop ₹380.7 · Target ₹445.6 · Risk/sh ₹21.6
