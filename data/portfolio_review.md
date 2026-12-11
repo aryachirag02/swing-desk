@@ -1,1 +1,1 @@
-# Weekly portfolio review — 2026-12-04
+# Weekly portfolio review — 2026-12-11
