@@ -15,16 +15,16 @@
     "TRAIL_ATR_MULT": 4.0
   },
   "train": {
-    "trades": 58,
-    "win_rate": 39.7,
-    "avg_win": 12612.0,
-    "avg_loss": -4180.0,
-    "profit_factor": 1.98,
-    "expectancy_R": 0.489,
-    "avg_hold_days": 25.6,
-    "total_return_pct": 18.4,
-    "annualized_pct": 15.4,
-    "max_drawdown_pct": -4.4
+    "trades": 54,
+    "win_rate": 44.4,
+    "avg_win": 16210.0,
+    "avg_loss": -4293.0,
+    "profit_factor": 3.02,
+    "expectancy_R": 0.728,
+    "avg_hold_days": 26.1,
+    "total_return_pct": 30.4,
+    "annualized_pct": 25.3,
+    "max_drawdown_pct": -3.9
   },
   "train_exit_breakdown": {
     "score decay": {
@@ -32,16 +32,16 @@
       "avg_R": -0.26
     },
     "stop": {
-      "n": 38,
-      "avg_R": 0.23
+      "n": 36,
+      "avg_R": 0.62
     },
     "stop (gap)": {
-      "n": 5,
-      "avg_R": -0.77
+      "n": 4,
+      "avg_R": -0.96
     },
     "time stop": {
-      "n": 9,
-      "avg_R": 2.77
+      "n": 8,
+      "avg_R": 2.78
     }
   },
   "validate": {
