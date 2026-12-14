@@ -2,8 +2,8 @@
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
 Nifty 25921.8 · 50DMA 24188.1 · 200DMA 24008.2 · 1M +2.6%
-**Breadth:** nan% of universe above 50-DMA (Narrow / weak) · A/D 0/0
-**Flows:** FII ₹-444 cr today (-1,593 cr 5-day) · DII ₹+1,272 cr
+**Breadth:** 59.6% of universe above 50-DMA (Selective) · A/D 234/262
+**Flows:** FII ₹+1,742 cr today (-535 cr 5-day) · DII ₹+812 cr
 
 **Indices:** NIFTY 50 25,921.8 (+0.8%) · BANK NIFTY 64,552.9 (+1.1%) · NIFTY PSU BANK 9,848.8 (+0.6%) · NIFTY IT 34,191.6 (-0.9%) · NIFTY ENERGY 36,702.1 (-0.1%) · NIFTY METAL 11,642.2 (-0.9%)
 
@@ -15,20 +15,19 @@ _Claude web-research on the day's 32 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Automobile and Auto Components (+nan%) · Capital Goods (+nan%) · Chemicals (+nan%) · Construction (+nan%)
+**Leading sectors:** Fast Moving Consumer Goods (+14.5%) · Healthcare (+1.2%) · Textiles (+1.0%) · Automobile and Auto Components (+0.9%)
 
 ## ✅ Strong Buy (4)
-- **CENTRALBK** (Financial Services · Small cap) — score 84, Breakout — new 20-day high on 4.6× volume. Entry ₹35.9 · Stop ₹33.7 · Target ₹40.3 · Risk/sh ₹2.2
-- **ETERNAL** (Consumer Services · Large cap) — score 84, Breakout — new 20-day high on 1.5× volume. Entry ₹406.6 · Stop ₹385.4 · Target ₹449.1 · Risk/sh ₹21.2
-- **SAILIFE** (Healthcare · Small cap) — score 84, Breakout — new 20-day high on 1.5× volume. Entry ₹2031.9 · Stop ₹1899.1 · Target ₹2297.5 · Risk/sh ₹132.8
-- **TRIDENT** (Textiles · Small cap) — score 81, Breakout — new 20-day high on 12.8× volume. Entry ₹27.9 · Stop ₹26.0 · Target ₹31.7 · Risk/sh ₹1.9
+- **CEATLTD** (Automobile and Auto Components · Small cap) — score 92, Breakout — new 20-day high on 3.8× volume. Entry ₹3715.5 · Stop ₹3508.5 · Target ₹4129.4 · Risk/sh ₹207.0
+- **APOLLOTYRE** (Automobile and Auto Components · Small cap) — score 90, Breakout — new 20-day high on 4.1× volume. Entry ₹456.8 · Stop ₹432.7 · Target ₹505.1 · Risk/sh ₹24.1
+- **CRAFTSMAN** (Automobile and Auto Components · Small cap) — score 87, Breakout — new 20-day high on 4.6× volume. Entry ₹13606.0 · Stop ₹12685.3 · Target ₹15447.4 · Risk/sh ₹920.7
+- **JKTYRE** (Automobile and Auto Components · Small cap) — score 84, Breakout — new 20-day high on 2.1× volume. Entry ₹386.5 · Stop ₹365.4 · Target ₹428.9 · Risk/sh ₹21.2
 
-## 🟢 Buy (2)
-- **UBL** (Fast Moving Consumer Goods · Mid cap) — score 78, Breakout — new 20-day high on 2.2× volume. Entry ₹1302.1 · Stop ₹1235.8 · Target ₹1434.7 · Risk/sh ₹66.3
-- **BIOCON** (Healthcare · Mid cap) — score 76, Breakout — new 20-day high on 2.5× volume. Entry ₹401.3 · Stop ₹381.2 · Target ₹441.5 · Risk/sh ₹20.1
+## 🟢 Buy (1)
+- **INDIGO** (Services · Large cap) — score 78, Breakout — new 20-day high on 1.6× volume. Entry ₹5820.0 · Stop ₹5552.4 · Target ₹6355.1 · Risk/sh ₹267.6
 
-## 👀 Watchlist (169)
-HAL · RKFORGE · FLUOROCHEM · SANSERA · ACE · EIHOTEL · ZENTEC · APOLLOTYRE · COROMANDEL · CPPLUS · ENGINERSIN · GRAPHITE · PETRONET · GLENMARK · HCLTECH · TCS · ZENSARTECH · 360ONE · AETHER · ATHERENERG · KPRMILL · SONACOMS · BANKBARODA · MAHABANK · ACUTAAS …
+## 👀 Watchlist (170)
+RKFORGE · NH · TRIDENT · CENTRALBK · GLENMARK · LAURUSLABS · DOMS · MSUMI · SANSERA · HINDUNILVR · PPLPHARMA · SAILIFE · SONACOMS · ASTERDM · EIHOTEL · ENDURANCE · ETERNAL · FLUOROCHEM · NEULANDLAB · ACE · DIVISLAB · HCLTECH · MANKIND · MCX · 360ONE …
 
 ## 📌 Position reminders (check Trade log tab)
 - **Exit** any holding whose score has dropped below 40; **Reduce** below 50.
