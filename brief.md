@@ -1,13 +1,13 @@
-# Daily swing brief — 2026-12-15
+# Daily swing brief — 2026-12-14
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
-Nifty 25900.6 · 50DMA 24318.0 · 200DMA 24010.9 · 1M +3.0%
-**Breadth:** 58.4% of universe above 50-DMA (Selective) · A/D 214/280
+Nifty 25931.5 · 50DMA 24252.4 · 200DMA 24008.7 · 1M +2.5%
+**Breadth:** 60.0% of universe above 50-DMA (Broad participation) · A/D 216/281
 **Flows:** FII ₹+1,068 cr today (+10,764 cr 5-day) · DII ₹-2,476 cr
 
-**Indices:** NIFTY 50 25,900.6 (-0.1%) · BANK NIFTY 64,081.8 (-0.5%) · NIFTY PHARMA 30,997.7 (+1.2%) · NIFTY IT 33,867.1 (-0.2%) · NIFTY ENERGY 36,348.4 (-0.8%) · NIFTY METAL 11,640.1 (-0.3%)
+**Indices:** NIFTY 50 25,931.5 (+0.0%) · BANK NIFTY 64,391.6 (-0.2%) · NIFTY PHARMA 30,623.2 (+1.3%) · NIFTY IT 33,937.5 (-0.7%) · NIFTY ENERGY 36,657.0 (-0.1%) · NIFTY METAL 11,676.6 (+0.3%)
 
-**Index F&O (dip-buy):** NIFTY 50 RSI2=50 → no setup · BANK NIFTY RSI2=30 → no setup
+**Index F&O (dip-buy):** NIFTY 50 RSI2=66 → no setup · BANK NIFTY RSI2=57 → no setup
 
 ---
 # Market intelligence — 2026-12-08
@@ -15,37 +15,32 @@ _Claude web-research on the day's 32 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Fast Moving Consumer Goods (+8.9%) · Textiles (+2.9%) · Healthcare (+2.5%) · Automobile and Auto Components (+1.9%)
+**Leading sectors:** Fast Moving Consumer Goods (+8.0%) · Textiles (+2.8%) · Healthcare (+2.2%) · Information Technology (+0.8%)
 
-## ✅ Strong Buy (8)
-- **GLENMARK** (Healthcare · Mid cap) — score 94, Breakout — new 20-day high on 1.6× volume. Entry ₹3083.1 · Stop ₹2892.9 · Target ₹3463.4 · Risk/sh ₹190.2
-- **PPLPHARMA** (Healthcare · Small cap) — score 94, Breakout — new 20-day high on 1.7× volume. Entry ₹272.8 · Stop ₹255.3 · Target ₹307.6 · Risk/sh ₹17.4
-- **RKFORGE** (Automobile and Auto Components · Small cap) — score 94, Breakout — new 20-day high on 5.2× volume. Entry ₹913.7 · Stop ₹852.7 · Target ₹1035.6 · Risk/sh ₹61.0
-- **ASTERDM** (Healthcare · Mid cap) — score 90, Breakout — new 20-day high on 2.4× volume. Entry ₹856.1 · Stop ₹803.1 · Target ₹962.1 · Risk/sh ₹53.0
-- **SAILIFE** (Healthcare · Small cap) — score 86, Breakout — new 20-day high on 1.4× volume. Entry ₹2076.3 · Stop ₹1947.5 · Target ₹2334.0 · Risk/sh ₹128.8
-- **GRANULES** (Healthcare · Small cap) — score 84, Breakout — new 20-day high on 1.8× volume. Entry ₹864.9 · Stop ₹815.1 · Target ₹964.4 · Risk/sh ₹49.8
-- **SUNPHARMA** (Healthcare · Large cap) — score 82, Breakout — new 20-day high on 1.7× volume. Entry ₹2042.6 · Stop ₹1953.7 · Target ₹2220.4 · Risk/sh ₹88.9
-- **PRIVISCL** (Chemicals · Small cap) — score 80, Breakout — new 20-day high on 1.5× volume. Entry ₹3957.0 · Stop ₹3759.7 · Target ₹4351.6 · Risk/sh ₹197.3
+## ✅ Strong Buy (10)
+- **ASTERDM** (Healthcare · Mid cap) — score 88, Breakout — new 20-day high on 1.9× volume. Entry ₹825.8 · Stop ₹774.2 · Target ₹928.8 · Risk/sh ₹51.5
+- **DOMS** (Fast Moving Consumer Goods · Small cap) — score 88, Breakout — new 20-day high on 1.9× volume. Entry ₹2386.8 · Stop ₹2227.5 · Target ₹2705.5 · Risk/sh ₹159.3
+- **NEULANDLAB** (Healthcare · Small cap) — score 88, Breakout — new 20-day high on 2.5× volume. Entry ₹23110.0 · Stop ₹21679.2 · Target ₹25971.7 · Risk/sh ₹1430.8
+- **KFINTECH** (Financial Services · Small cap) — score 86, Breakout — new 20-day high on 2.2× volume. Entry ₹1016.0 · Stop ₹954.2 · Target ₹1139.7 · Risk/sh ₹61.8
+- **ANGELONE** (Financial Services · Small cap) — score 84, Breakout — new 20-day high on 1.9× volume. Entry ₹406.0 · Stop ₹375.7 · Target ₹466.5 · Risk/sh ₹30.3
+- **EIHOTEL** (Consumer Services · Small cap) — score 84, Breakout — new 20-day high on 3.2× volume. Entry ₹369.9 · Stop ₹342.7 · Target ₹424.1 · Risk/sh ₹27.1
+- **SUNPHARMA** (Healthcare · Large cap) — score 84, Breakout — new 20-day high on 2.4× volume. Entry ₹1991.0 · Stop ₹1906.1 · Target ₹2160.8 · Risk/sh ₹84.9
+- **TATACOMM** (Telecommunication · Mid cap) — score 82, Breakout — new 20-day high on 7.9× volume. Entry ₹1884.3 · Stop ₹1776.5 · Target ₹2099.9 · Risk/sh ₹107.8
+- **FORCEMOT** (Automobile and Auto Components · Small cap) — score 81, Breakout — new 20-day high on 1.5× volume. Entry ₹25650.0 · Stop ₹23879.7 · Target ₹29190.7 · Risk/sh ₹1770.3
+- **MINDACORP** (Automobile and Auto Components · Small cap) — score 80, Breakout — new 20-day high on 11.5× volume. Entry ₹780.6 · Stop ₹725.0 · Target ₹891.9 · Risk/sh ₹55.6
 
-## 🟢 Buy (2)
-- **COROMANDEL** (Chemicals · Mid cap) — score 78, Breakout — new 20-day high on 3.0× volume. Entry ₹2109.5 · Stop ₹1989.8 · Target ₹2349.0 · Risk/sh ₹119.7
-- **BIOCON** (Healthcare · Mid cap) — score 75, Breakout — new 20-day high on 2.3× volume. Entry ₹421.0 · Stop ₹399.7 · Target ₹463.6 · Risk/sh ₹21.3
+## 🟢 Buy (3)
+- **COROMANDEL** (Chemicals · Mid cap) — score 78, Breakout — new 20-day high on 1.6× volume. Entry ₹2049.5 · Stop ₹1936.5 · Target ₹2275.5 · Risk/sh ₹113.0
+- **APOLLOTYRE** (Automobile and Auto Components · Small cap) — score 76, Breakout — new 20-day high on 1.7× volume. Entry ₹462.5 · Stop ₹438.1 · Target ₹511.4 · Risk/sh ₹24.4
+- **ENDURANCE** (Automobile and Auto Components · Mid cap) — score 76, Breakout — new 20-day high on 11.2× volume. Entry ₹2970.4 · Stop ₹2767.9 · Target ₹3375.3 · Risk/sh ₹202.5
 
 ## 📅 Results due soon (earnings gaps jump past stops — size down or wait)
-- **TECHM** — 2027-01-14
 - **HCLTECH** — 2027-01-11
 - **TCS** — 2027-01-11
-- **HDFCLIFE** — 2027-01-14
-- **360ONE** — 2027-01-14
-- **DLF** — 2027-01-14
-- **ICICIBANK** — 2027-01-14
-- **LTTS** — 2027-01-14
-- **HDFCAMC** — 2027-01-14
-- **INDHOTEL** — 2027-01-14
-- **RBLBANK** — 2027-01-14
+- **INFY** — 2027-01-13
 
-## 👀 Watchlist (161)
-SONACOMS · CUPID · ENDURANCE · SANSERA · TECHM · WELSPUNLIV · LAURUSLABS · MINDACORP · RUBICON · ASAHIINDIA · BHARATFORG · TRIDENT · CIPLA · HCLTECH · TCS · AUROPHARMA · CEATLTD · COHANCE · NEULANDLAB · ZYDUSLIFE · DOMS · MARICO · TORNTPHARM · UNOMINDA · BANKBARODA …
+## 👀 Watchlist (152)
+GLENMARK · CUPID · COFORGE · HCLTECH · BBOX · COHANCE · ZENSARTECH · 360ONE · MANKIND · MOTILALOFS · PPLPHARMA · BANKINDIA · MCX · BANKBARODA · CEATLTD · SONACOMS · TCS · TECHM · ZYDUSLIFE · FORTIS · KPRMILL · NAVINFLUOR · RKFORGE · TORNTPHARM · AXISBANK …
 
 ## 📌 Position reminders (check Trade log tab)
 - **Exit** any holding whose score has dropped below 40; **Reduce** below 50.
