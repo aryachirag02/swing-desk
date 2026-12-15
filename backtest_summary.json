@@ -2,11 +2,11 @@
   "windows": {
     "train": [
       "2025-04-01",
-      "2026-06-10"
+      "2026-06-11"
     ],
     "validate": [
-      "2026-06-11",
-      "2026-12-14"
+      "2026-06-12",
+      "2026-12-15"
     ]
   },
   "params_used": {
@@ -46,20 +46,20 @@
   },
   "validate": {
     "trades": 9,
-    "win_rate": 44.4,
-    "avg_win": 7312.0,
-    "avg_loss": -2056.0,
-    "profit_factor": 2.85,
-    "expectancy_R": 0.026,
-    "avg_hold_days": 14.9,
-    "total_return_pct": 4.7,
-    "annualized_pct": 9.5,
+    "win_rate": 55.6,
+    "avg_win": 5008.0,
+    "avg_loss": -4214.0,
+    "profit_factor": 1.49,
+    "expectancy_R": -0.103,
+    "avg_hold_days": 15.7,
+    "total_return_pct": 3.6,
+    "annualized_pct": 7.2,
     "max_drawdown_pct": -3.4
   },
   "validate_exit_breakdown": {
     "end of test": {
       "n": 7,
-      "avg_R": 0.32
+      "avg_R": 0.15
     },
     "stop": {
       "n": 2,
