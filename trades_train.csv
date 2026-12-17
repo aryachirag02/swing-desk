@@ -7,7 +7,7 @@ JKCEMENT.NS,Construction Materials,2025-04-25,2025-05-09,5229.9,4889.98,8,9,stop
 CRAFTSMAN.NS,Automobile and Auto Components,2025-05-13,2025-06-12,5069.54,5248.17,1,22,score decay,green,179.0,0.38
 GABRIEL.NS,Automobile and Auto Components,2025-05-13,2025-06-17,616.17,591.86,173,25,score decay,green,-4206.0,-0.42
 PRIVISCL.NS,Chemicals,2025-05-09,2025-06-19,2086.62,2118.24,45,29,stop,green,1423.0,0.15
-SUPREMEIND.NS,Capital Goods,2025-06-18,2025-06-23,4532.6,4249.01,22,3,stop,green,-6239.0,-1.0
+SUPREMEIND.NS,Capital Goods,2025-06-18,2025-06-23,4532.6,4249.02,22,3,stop,green,-6239.0,-1.0
 RHIM.NS,Capital Goods,2025-06-13,2025-06-26,472.37,472.37,13,9,stop,green,0.0,0.0
 MFSL.NS,Financial Services,2025-04-28,2025-07-17,1260.0,1526.37,113,57,stop,green,30100.0,4.18
 AUBANK.NS,Financial Services,2025-04-24,2025-07-18,657.05,794.13,202,60,time stop,green,27690.0,2.79
@@ -24,7 +24,7 @@ KIMS.NS,Healthcare,2025-07-25,2025-07-31,786.05,740.0,16,4,stop (gap),green,-737
 KPRMILL.NS,Textiles,2025-05-09,2025-08-01,1141.9,1061.9,97,60,score decay,green,-7761.0,-0.8
 GALLANTT.NS,Capital Goods,2025-06-24,2025-08-14,523.15,686.27,70,37,stop,green,11419.0,3.46
 ECLERX.NS,Services,2025-07-18,2025-09-24,1846.51,2031.93,96,46,stop,green,17800.0,1.58
-DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.68,2264.32,116,45,stop,green,887.0,0.08
+DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.67,2264.32,116,45,stop,green,887.0,0.08
 HDFCAMC.NS,Financial Services,2025-07-17,2025-10-01,2633.65,2718.3,65,52,score decay,green,5502.0,0.71
 INDIACEM.NS,Construction Materials,2025-07-23,2025-10-20,368.6,392.15,1,60,time stop,green,24.0,0.99
 FORTIS.NS,Healthcare,2025-07-25,2025-10-23,843.46,1048.34,270,60,time stop,green,55318.0,4.94
