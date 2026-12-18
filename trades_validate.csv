@@ -1,12 +1,13 @@
 ticker,sector,entry_date,exit_date,entry,exit,qty,bars,reason,regime,pnl,r_mult
-CUPID.NS,Fast Moving Consumer Goods,2026-11-13,2026-11-17,388.9,357.3,325,2,stop,green,-10269.0,-1.0
-MSUMI.NS,Automobile and Auto Components,2026-11-20,2026-12-11,41.75,39.55,5,14,stop,green,-11.0,-1.0
-TRIDENT.NS,Textiles,2026-12-11,2026-12-16,27.72,25.8,7,3,stop,green,-13.0,-1.0
+CUPID.NS,Fast Moving Consumer Goods,2026-11-13,2026-11-17,388.9,357.3,324,2,stop,green,-10238.0,-1.0
+MSUMI.NS,Automobile and Auto Components,2026-11-20,2026-12-11,41.75,39.55,6,14,stop,green,-13.0,-1.0
 EMCURE.NS,Healthcare,2026-11-13,2026-12-17,2325.0,2164.6,64,23,stop,green,-10266.0,-1.0
-ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-17,295.15,295.15,632,21,stop,green,0.0,0.0
-DLF.NS,Realty,2026-11-13,2026-12-17,767.0,807.05,270,23,end of test,green,10813.0,1.05
-PRESTIGE.NS,Realty,2026-11-13,2026-12-17,1687.4,1698.9,93,23,end of test,green,1070.0,0.1
-PHOENIXLTD.NS,Realty,2026-11-13,2026-12-17,2300.0,2306.0,77,23,end of test,green,462.0,0.05
-HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-17,504.75,558.85,278,22,end of test,green,15040.0,1.48
-GLENMARK.NS,Healthcare,2026-12-17,2026-12-17,3113.0,3291.0,54,0,end of test,green,9612.0,0.94
-ASTERDM.NS,Healthcare,2026-12-17,2026-12-17,870.0,860.4,180,0,end of test,green,-1728.0,-0.18
+ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-17,295.15,295.15,631,21,stop,green,0.0,0.0
+PRESTIGE.NS,Realty,2026-11-13,2026-12-18,1687.4,1687.4,93,24,stop,green,0.0,0.0
+DLF.NS,Realty,2026-11-13,2026-12-18,767.0,793.0,270,24,end of test,green,7020.0,0.68
+PHOENIXLTD.NS,Realty,2026-11-13,2026-12-18,2300.0,2201.4,77,24,end of test,green,-7592.0,-0.74
+HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-18,504.75,572.3,278,23,end of test,green,18779.0,1.85
+TRIDENT.NS,Textiles,2026-12-10,2026-12-18,25.3,26.01,1,6,end of test,green,1.0,0.46
+GLENMARK.NS,Healthcare,2026-12-17,2026-12-18,3113.0,3246.5,54,1,end of test,green,7209.0,0.71
+ASTERDM.NS,Healthcare,2026-12-17,2026-12-18,870.0,880.0,180,1,end of test,green,1800.0,0.19
+ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-18,2171.6,2200.1,72,0,end of test,green,2052.0,0.2

@@ -22,7 +22,7 @@ KIMS.NS,Healthcare,2025-07-25,2025-07-31,786.05,740.0,9,4,stop (gap),green,-414.
 KPRMILL.NS,Textiles,2025-05-09,2025-08-01,1141.9,1061.9,97,60,score decay,green,-7761.0,-0.8
 MRF.NS,Automobile and Auto Components,2025-07-10,2025-08-08,149601.11,142897.82,1,21,stop,green,-6703.0,-1.0
 ECLERX.NS,Services,2025-07-18,2025-09-24,1846.51,2031.93,94,46,stop,green,17429.0,1.58
-DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.68,2264.32,91,45,stop,green,696.0,0.08
+DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.67,2264.32,91,45,stop,green,696.0,0.08
 BOSCHLTD.NS,Automobile and Auto Components,2025-07-14,2025-09-26,36055.15,37939.89,1,52,stop,green,1885.0,1.15
 HDFCAMC.NS,Financial Services,2025-07-17,2025-10-01,2633.65,2718.3,69,52,score decay,green,5841.0,0.71
 FORTIS.NS,Healthcare,2025-07-25,2025-10-23,843.46,1048.34,266,60,time stop,green,54499.0,4.94
