@@ -1,13 +1,13 @@
-# Daily swing brief — 2026-12-22
+# Daily swing brief — 2026-12-21
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
-Nifty 25465.2 · 50DMA 24627.9 · 200DMA 24012.9 · 1M -1.3%
-**Breadth:** 46.7% of universe above 50-DMA (Selective) · A/D 121/374
+Nifty 25562.6 · 50DMA 24563.2 · 200DMA 24013.1 · 1M +0.2%
+**Breadth:** 50.9% of universe above 50-DMA (Selective) · A/D 129/370
 **Flows:** FII ₹-2,534 cr today (-4,381 cr 5-day) · DII ₹+3,331 cr
 
-**Indices:** NIFTY 50 25,465.2 (-0.4%) · BANK NIFTY 62,739.0 (-0.3%) · NIFTY PHARMA 31,460.8 (+0.7%) · NIFTY IT 32,772.1 (+0.1%) · NIFTY METAL 11,418.0 (-0.3%) · NIFTY PSU BANK 9,164.0 (+0.0%)
+**Indices:** NIFTY 50 25,562.6 (-0.6%) · BANK NIFTY 62,906.9 (-1.6%) · NIFTY PHARMA 31,227.5 (-1.5%) · NIFTY IT 32,741.8 (+0.2%) · NIFTY METAL 11,450.3 (-1.6%) · NIFTY FMCG 48,556.6 (-1.1%)
 
-**Index F&O (dip-buy):** NIFTY 50 RSI2=9 → BUY-DIP setup (RSI2<10, above 200DMA) · BANK NIFTY RSI2=15 → no setup
+**Index F&O (dip-buy):** NIFTY 50 RSI2=16 → no setup · BANK NIFTY RSI2=19 → no setup
 
 ---
 # Market intelligence — 2026-12-16
@@ -15,37 +15,38 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Fast Moving Consumer Goods (+7.8%) · Healthcare (+6.8%) · Information Technology (+2.8%) · Automobile and Auto Components (+0.9%)
+**Leading sectors:** Fast Moving Consumer Goods (+9.8%) · Healthcare (+6.0%) · Information Technology (+2.9%) · Textiles (+1.6%)
 
-## ✅ Strong Buy (5)
-- **LAURUSLABS** (Healthcare · Mid cap) — score 92, Breakout — new 20-day high on 2.5× volume. Entry ₹2860.0 · Stop ₹2681.4 · Target ₹3217.3 · Risk/sh ₹178.6
-- **LTTS** (Information Technology · Mid cap) — score 92, Breakout — new 20-day high on 2.6× volume. Entry ₹4709.8 · Stop ₹4452.8 · Target ₹5223.9 · Risk/sh ₹257.0 · 📅 results 2027-01-14 — inside holding window
-- **FSL** (Services · Small cap) — score 90, Breakout — new 20-day high on 1.7× volume. Entry ₹304.9 · Stop ₹286.1 · Target ₹342.5 · Risk/sh ₹18.8
-- **GLENMARK** (Healthcare · Mid cap) — score 90, Breakout — new 20-day high on 1.4× volume. Entry ₹3330.8 · Stop ₹3133.7 · Target ₹3725.0 · Risk/sh ₹197.1
-- **ACUTAAS** (Healthcare · Small cap) — score 86, Breakout — new 20-day high on 1.9× volume. Entry ₹4443.5 · Stop ₹4158.5 · Target ₹5013.5 · Risk/sh ₹285.0
+## ✅ Strong Buy (6)
+- **ENGINERSIN** (Construction · Small cap) — score 90, Breakout — new 20-day high on 3.0× volume. Entry ₹325.6 · Stop ₹300.0 · Target ₹377.0 · Risk/sh ₹25.7
+- **HAL** (Capital Goods · Large cap) — score 88, Breakout — new 20-day high on 3.3× volume. Entry ₹5762.5 · Stop ₹5455.5 · Target ₹6376.5 · Risk/sh ₹307.0
+- **POLYMED** (Healthcare · Small cap) — score 86, Breakout — new 20-day high on 4.7× volume. Entry ₹1885.8 · Stop ₹1751.3 · Target ₹2154.8 · Risk/sh ₹134.5
+- **AZAD** (Capital Goods · Small cap) — score 84, Breakout — new 20-day high on 4.3× volume. Entry ₹2864.8 · Stop ₹2665.2 · Target ₹3264.1 · Risk/sh ₹199.6
+- **BELRISE** (Automobile and Auto Components · Small cap) — score 81, Breakout — new 20-day high on 15.0× volume. Entry ₹279.7 · Stop ₹261.0 · Target ₹316.9 · Risk/sh ₹18.6
+- **PRIVISCL** (Chemicals · Small cap) — score 81, Breakout — new 20-day high on 3.8× volume. Entry ₹4181.2 · Stop ₹3977.0 · Target ₹4589.6 · Risk/sh ₹204.2
 
-## 🟢 Buy (1)
-- **CLEANMAX** (Power · Small cap) — score 78, Breakout — new 20-day high on 1.4× volume. Entry ₹1339.8 · Stop ₹1262.6 · Target ₹1494.1 · Risk/sh ₹77.2
+## 🟢 Buy (0)
+- none today
 
 ## 📅 Results due soon (earnings gaps jump past stops — size down or wait)
-- **LTTS** — 2027-01-14
-- **COFORGE** — 2027-01-21
-- **ETERNAL** — 2027-01-21
 - **POONAWALLA** — 2027-01-15
-- **SONACOMS** — 2027-01-21
+- **LTTS** — 2027-01-14
 - **TECHM** — 2027-01-14
-- **MCX** — 2027-01-21
-- **CIPLA** — 2027-01-21
-- **TCS** — 2027-01-11
 - **360ONE** — 2027-01-14
+- **HDFCAMC** — 2027-01-14
 - **HDFCBANK** — 2027-01-16
-- **HINDPETRO** — 2027-01-20
-- **ICICIBANK** — 2027-01-14
-- **INDUSINDBK** — 2027-01-21
+- **HCLTECH** — 2027-01-11
 - **PERSISTENT** — 2027-01-19
+- **BHEL** — 2027-01-19
+- **INDHOTEL** — 2027-01-14
+- **TCS** — 2027-01-11
+- **WIPRO** — 2027-01-15
+- **DLF** — 2027-01-14
+- **ICICIBANK** — 2027-01-14
+- **TATAELXSI** — 2027-01-12
 
-## 👀 Watchlist (133)
-ENGINERSIN · STARHEALTH · SAILIFE · ATHERENERG · AUROPHARMA · COFORGE · COHANCE · HONASA · PPLPHARMA · RKFORGE · ASTERDM · DIVISLAB · BSE · BBOX · CYIENT · PTCIL · BLS · RUBICON · SANSERA · MINDACORP · AETHER · ANANDRATHI · NYKAA · POLYMED · ANTHEM …
+## 👀 Watchlist (153)
+GLENMARK · ACUTAAS · HONASA · MEDANTA · AUROPHARMA · BSE · AETHER · ANANDRATHI · BOSCHLTD · COFORGE · ETERNAL · PPLPHARMA · DOMS · POONAWALLA · RAINBOW · BBOX · NYKAA · SAILIFE · STARHEALTH · SUNPHARMA · ASTERDM · CIPLA · COHANCE · CYIENT · RUBICON …
 
 ## 📌 Position reminders (check Trade log tab)
 - **Exit** any holding whose score has dropped below 40; **Reduce** below 50.
