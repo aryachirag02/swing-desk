@@ -2,8 +2,8 @@
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
 Nifty 25465.2 · 50DMA 24627.9 · 200DMA 24012.9 · 1M -1.3%
-**Breadth:** 46.6% of universe above 50-DMA (Selective) · A/D 120/374
-**Flows:** FII ₹-9,430 cr today (-778 cr 5-day) · DII ₹+7,655 cr
+**Breadth:** 46.7% of universe above 50-DMA (Selective) · A/D 121/374
+**Flows:** FII ₹-2,534 cr today (-4,381 cr 5-day) · DII ₹+3,331 cr
 
 **Indices:** NIFTY 50 25,465.2 (-0.4%) · BANK NIFTY 62,739.0 (-0.3%) · NIFTY PHARMA 31,460.8 (+0.7%) · NIFTY IT 32,772.1 (+0.1%) · NIFTY METAL 11,418.0 (-0.3%) · NIFTY PSU BANK 9,164.0 (+0.0%)
 
@@ -44,7 +44,7 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 - **INDUSINDBK** — 2027-01-21
 - **PERSISTENT** — 2027-01-19
 
-## 👀 Watchlist (132)
+## 👀 Watchlist (133)
 ENGINERSIN · STARHEALTH · SAILIFE · ATHERENERG · AUROPHARMA · COFORGE · COHANCE · HONASA · PPLPHARMA · RKFORGE · ASTERDM · DIVISLAB · BSE · BBOX · CYIENT · PTCIL · BLS · RUBICON · SANSERA · MINDACORP · AETHER · ANANDRATHI · NYKAA · POLYMED · ANTHEM …
 
 ## 📌 Position reminders (check Trade log tab)
