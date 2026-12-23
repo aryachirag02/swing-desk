@@ -3,7 +3,7 @@
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
 Nifty 25526.0 · 50DMA 24629.1 · 200DMA 24013.2 · 1M -1.1%
 **Breadth:** 46.7% of universe above 50-DMA (Selective) · A/D 290/203
-**Flows:** FII ₹-2,534 cr today (-4,381 cr 5-day) · DII ₹+3,331 cr
+**Flows:** FII ₹+14 cr today (-6,351 cr 5-day) · DII ₹+160 cr
 
 **Indices:** NIFTY 50 25,526.0 (-0.1%) · BANK NIFTY 62,990.5 (+0.1%) · NIFTY PHARMA 31,650.4 (+1.4%) · NIFTY IT 32,353.1 (-1.2%) · NIFTY PSU BANK 9,247.9 (+0.9%) · NIFTY METAL 11,433.3 (-0.1%)
 
