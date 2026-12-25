@@ -1,16 +1,16 @@
 ticker,sector,entry_date,exit_date,entry,exit,qty,bars,reason,regime,pnl,r_mult
 CUPID.NS,Fast Moving Consumer Goods,2026-11-13,2026-11-17,388.9,357.3,324,2,stop,green,-10238.0,-1.0
 MSUMI.NS,Automobile and Auto Components,2026-11-20,2026-12-11,41.75,39.55,5,14,stop,green,-11.0,-1.0
-TRIDENT.NS,Textiles,2026-12-11,2026-12-16,27.72,25.8,7,3,stop,green,-13.0,-1.0
 EMCURE.NS,Healthcare,2026-11-13,2026-12-17,2325.0,2164.6,63,23,stop,green,-10106.0,-1.0
-ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-17,295.15,295.15,639,21,stop,green,0.0,0.0
+ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-17,295.15,295.15,638,21,stop,green,0.0,0.0
 PRESTIGE.NS,Realty,2026-11-13,2026-12-18,1687.4,1687.4,93,24,stop,green,0.0,0.0
 PHOENIXLTD.NS,Realty,2026-11-13,2026-12-21,2300.0,2166.81,77,25,stop,green,-10256.0,-1.0
 DOMS.NS,Fast Moving Consumer Goods,2026-12-21,2026-12-23,2519.0,2345.82,5,2,stop,green,-866.0,-1.0
-DLF.NS,Realty,2026-11-13,2026-12-23,767.0,789.6,269,27,end of test,green,6079.0,0.59
-HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-23,504.75,576.35,278,26,end of test,green,19905.0,1.96
-GLENMARK.NS,Healthcare,2026-12-17,2026-12-23,3113.0,3329.3,54,4,end of test,green,11680.0,1.15
-ASTERDM.NS,Healthcare,2026-12-17,2026-12-23,870.0,859.8,180,4,end of test,green,-1836.0,-0.19
-ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-23,2171.6,2159.9,72,3,end of test,green,-842.0,-0.08
-MEDANTA.NS,Healthcare,2026-12-21,2026-12-23,1610.0,1582.1,96,2,end of test,green,-2678.0,-0.26
-LTTS.NS,Information Technology,2026-12-23,2026-12-23,4715.0,4694.1,2,0,end of test,green,-42.0,-0.08
+DLF.NS,Realty,2026-11-13,2026-12-24,767.0,779.2,269,28,end of test,green,3282.0,0.32
+HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-24,504.75,575.35,278,27,end of test,green,19627.0,1.93
+TRIDENT.NS,Textiles,2026-12-10,2026-12-24,25.3,24.46,1,10,end of test,green,-1.0,-0.54
+GLENMARK.NS,Healthcare,2026-12-17,2026-12-24,3113.0,3292.8,54,5,end of test,green,9709.0,0.95
+ASTERDM.NS,Healthcare,2026-12-17,2026-12-24,870.0,875.05,180,5,end of test,green,909.0,0.09
+ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-24,2171.6,2160.6,72,4,end of test,green,-792.0,-0.08
+MEDANTA.NS,Healthcare,2026-12-21,2026-12-24,1610.0,1563.7,96,3,end of test,green,-4445.0,-0.43
+LTTS.NS,Information Technology,2026-12-23,2026-12-24,4715.0,4543.8,2,1,end of test,green,-342.0,-0.67
