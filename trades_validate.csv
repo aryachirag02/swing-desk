@@ -7,11 +7,10 @@ ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-17,295.15,295.15,637,21,sto
 PRESTIGE.NS,Realty,2026-11-13,2026-12-18,1687.4,1687.4,93,24,stop,green,0.0,0.0
 PHOENIXLTD.NS,Realty,2026-11-13,2026-12-21,2300.0,2166.81,77,25,stop,green,-10256.0,-1.0
 DOMS.NS,Fast Moving Consumer Goods,2026-12-21,2026-12-23,2519.0,2345.82,59,2,stop,green,-10218.0,-1.0
-LTTS.NS,Information Technology,2026-12-23,2026-12-28,4715.0,4457.97,33,2,stop,green,-8482.0,-1.0
-DLF.NS,Realty,2026-11-13,2026-12-28,767.0,780.0,269,29,end of test,green,3497.0,0.34
-HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-28,504.75,574.3,278,28,end of test,green,19335.0,1.91
-GLENMARK.NS,Healthcare,2026-12-17,2026-12-28,3113.0,3271.3,54,6,end of test,green,8548.0,0.84
-ASTERDM.NS,Healthcare,2026-12-17,2026-12-28,870.0,869.1,179,6,end of test,green,-161.0,-0.02
-ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-28,2171.6,2160.0,72,5,end of test,green,-835.0,-0.08
-ZYDUSLIFE.NS,Healthcare,2026-12-18,2026-12-28,1340.0,1300.7,1,5,end of test,green,-39.0,-0.55
-BELRISE.NS,Automobile and Auto Components,2026-12-28,2026-12-28,294.0,289.56,469,0,end of test,green,-2082.0,-0.21
+DLF.NS,Realty,2026-11-13,2026-12-24,767.0,779.2,269,28,end of test,green,3282.0,0.32
+HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-24,504.75,575.35,278,27,end of test,green,19627.0,1.93
+GLENMARK.NS,Healthcare,2026-12-17,2026-12-24,3113.0,3292.8,54,5,end of test,green,9709.0,0.95
+ASTERDM.NS,Healthcare,2026-12-17,2026-12-24,870.0,875.05,179,5,end of test,green,904.0,0.09
+ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-24,2171.6,2160.6,72,4,end of test,green,-792.0,-0.08
+ZYDUSLIFE.NS,Healthcare,2026-12-18,2026-12-24,1340.0,1310.2,1,4,end of test,green,-30.0,-0.42
+LTTS.NS,Information Technology,2026-12-23,2026-12-24,4715.0,4543.8,33,1,end of test,green,-5650.0,-0.67
