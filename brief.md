@@ -1,13 +1,13 @@
-# Daily swing brief — 2026-12-28
+# Daily swing brief — 2026-12-24
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
-Nifty 25390.7 · 50DMA 24799.7 · 200DMA 24021.3 · 1M -1.9%
-**Breadth:** 44.1% of universe above 50-DMA (Selective) · A/D 247/248
-**Flows:** FII ₹-1,855 cr today (-9,679 cr 5-day) · DII ₹+2,211 cr
+Nifty 25280.4 · 50DMA 24746.3 · 200DMA 24016.7 · 1M -2.1%
+**Breadth:** 42.6% of universe above 50-DMA (Selective) · A/D 124/374
+**Flows:** FII ₹+1,298 cr today (-12,507 cr 5-day) · DII ₹-442 cr
 
-**Indices:** NIFTY 50 25,390.7 (+0.4%) · BANK NIFTY 63,391.8 (+0.7%) · NIFTY PHARMA 31,530.6 (+0.2%) · NIFTY MIDCAP 50 17,780.7 (+0.4%) · NIFTY INFRA 9,168.5 (+0.5%) · NIFTY REALTY 924.0 (+0.9%)
+**Indices:** NIFTY 50 25,280.4 (-1.0%) · BANK NIFTY 62,977.1 (-0.0%) · NIFTY PHARMA 31,476.7 (-0.5%) · NIFTY MIDCAP 50 17,709.2 (-0.8%) · NIFTY INFRA 9,126.8 (-1.1%) · NIFTY FMCG 47,574.6 (-2.1%)
 
-**Index F&O (dip-buy):** NIFTY 50 RSI2=46 → no setup · BANK NIFTY RSI2=83 → no setup
+**Index F&O (dip-buy):** NIFTY 50 RSI2=11 → no setup · BANK NIFTY RSI2=44 → no setup
 
 ---
 # Market intelligence — 2026-12-16
@@ -15,33 +15,33 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Healthcare (+6.2%) · Automobile and Auto Components (+2.8%) · Fast Moving Consumer Goods (+2.4%) · Chemicals (+0.7%)
+**Leading sectors:** Fast Moving Consumer Goods (+8.8%) · Healthcare (+7.3%) · Automobile and Auto Components (+2.4%) · Chemicals (+1.9%)
 
-## ✅ Strong Buy (1)
-- **TENNIND** (Automobile and Auto Components · Small cap) — score 84, Breakout — new 20-day high on 12.8× volume. Entry ₹523.2 · Stop ₹479.4 · Target ₹610.7 · Risk/sh ₹43.8
-
-## 🟢 Buy (0)
+## ✅ Strong Buy (0)
 - none today
 
+## 🟢 Buy (1)
+- **BELRISE** (Automobile and Auto Components · Small cap) — score 79, Breakout — new 20-day high on 1.4× volume. Entry ₹294.6 · Stop ₹273.1 · Target ₹337.7 · Risk/sh ₹21.5
+
 ## 📅 Results due soon (earnings gaps jump past stops — size down or wait)
-- **SONACOMS** — 2027-01-21
 - **LAURUSLABS** — 2027-01-22
 - **CIPLA** — 2027-01-21
-- **MANKIND** — 2027-01-26
-- **PPLPHARMA** — 2027-01-27
-- **ETERNAL** — 2027-01-21
+- **INDUSINDBK** — 2027-01-21
+- **POONAWALLA** — 2027-01-15
+- **SONACOMS** — 2027-01-21
 - **SYNGENE** — 2027-01-20
-- **360ONE** — 2027-01-14
-- **ICICIBANK** — 2027-01-14
-- **KOTAKBANK** — 2027-01-23
+- **ETERNAL** — 2027-01-21
+- **LTTS** — 2027-01-19
 - **BHEL** — 2027-01-19
-- **INDHOTEL** — 2027-01-14
-- **DRREDDY** — 2027-01-21
-- **GLAND** — 2027-01-27
-- **COFORGE** — 2027-01-21
+- **HDFCBANK** — 2027-01-16
+- **HINDPETRO** — 2027-01-20
+- **ICICIBANK** — 2027-01-14
+- **MCX** — 2027-01-21
+- **360ONE** — 2027-01-14
+- **KOTAKBANK** — 2027-01-23
 
-## 👀 Watchlist (130)
-SONACOMS · ACUTAAS · ENDURANCE · LAURUSLABS · ATHERENERG · ENGINERSIN · GLENMARK · HONASA · RKFORGE · EXIDEIND · PRIVISCL · AETHER · ANTHEM · ASTERDM · BIOCON · CIPLA · DIVISLAB · PHOENIXLTD · ZYDUSLIFE · STARHEALTH · BSE · COHANCE · HAL · MINDACORP · SAILIFE …
+## 👀 Watchlist (134)
+LAURUSLABS · AETHER · BOSCHLTD · ACUTAAS · SAILIFE · ASTERDM · ATHERENERG · ENGINERSIN · HONASA · PPLPHARMA · CIPLA · SANSERA · COHANCE · ANTHEM · DIVISLAB · INDUSINDBK · SUNPHARMA · ZYDUSLIFE · EXIDEIND · FORTIS · BSE · GLENMARK · HAL · MINDACORP · PRIVISCL …
 
 ## 📌 Position reminders (check Trade log tab)
 - **Exit** any holding whose score has dropped below 40; **Reduce** below 50.
