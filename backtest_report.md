@@ -5,12 +5,12 @@
 - **trades**: 54
 - **win rate**: 44.4
 - **avg win**: 15533.0
-- **avg loss**: -4263.0
-- **profit factor**: 2.91
+- **avg loss**: -4182.0
+- **profit factor**: 2.97
 - **expectancy R**: 0.842
-- **avg hold days**: 26.6
-- **total return pct**: 28.9
-- **annualized pct**: 24.2
+- **avg hold days**: 26.5
+- **total return pct**: 29.2
+- **annualized pct**: 24.4
 - **max drawdown pct**: -3.9
 
 ## Validate window (2026-06-25 to 2026-12-29)

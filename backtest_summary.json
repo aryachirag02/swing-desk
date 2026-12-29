@@ -18,12 +18,12 @@
     "trades": 54,
     "win_rate": 44.4,
     "avg_win": 15533.0,
-    "avg_loss": -4263.0,
-    "profit_factor": 2.91,
+    "avg_loss": -4182.0,
+    "profit_factor": 2.97,
     "expectancy_R": 0.842,
-    "avg_hold_days": 26.6,
-    "total_return_pct": 28.9,
-    "annualized_pct": 24.2,
+    "avg_hold_days": 26.5,
+    "total_return_pct": 29.2,
+    "annualized_pct": 24.4,
     "max_drawdown_pct": -3.9
   },
   "train_exit_breakdown": {
