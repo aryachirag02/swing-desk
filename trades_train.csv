@@ -22,7 +22,7 @@ IGIL.NS,Services,2025-07-25,2025-08-01,403.8,378.57,448,5,stop,green,-11304.0,-1
 ZFCVINDIA.NS,Automobile and Auto Components,2025-07-25,2025-08-01,2246.4,2149.7,24,5,score decay,green,-2321.0,-0.82
 GALLANTT.NS,Capital Goods,2025-06-24,2025-08-14,523.15,686.28,75,37,stop,green,12235.0,3.46
 ECLERX.NS,Services,2025-07-18,2025-09-24,1846.51,2031.92,97,46,stop,green,17984.0,1.58
-DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.67,2264.32,118,45,stop,green,902.0,0.08
+DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.68,2264.32,118,45,stop,green,902.0,0.08
 HDFCAMC.NS,Financial Services,2025-07-17,2025-10-01,2633.65,2718.3,66,52,score decay,green,5587.0,0.71
 BELRISE.NS,Automobile and Auto Components,2025-07-14,2025-10-09,118.76,156.48,9,60,time stop,green,340.0,3.51
 MCX.NS,Financial Services,2025-10-14,2025-10-24,1798.39,1798.39,120,7,stop,green,0.0,0.0
@@ -45,8 +45,8 @@ RELIANCE.NS,Oil Gas & Consumable Fuels,2025-11-21,2026-01-06,1533.91,1533.91,120
 AVANTIFEED.NS,Fast Moving Consumer Goods,2026-01-02,2026-01-08,870.58,814.18,75,4,stop,green,-4230.0,-1.0
 LTF.NS,Financial Services,2025-10-14,2026-01-09,265.27,296.65,831,60,time stop,green,26074.0,2.31
 HINDCOPPER.NS,Metals & Mining,2025-12-08,2026-01-09,370.0,510.0,2,23,stop,green,280.0,5.36
+BRITANNIA.NS,Fast Moving Consumer Goods,2026-01-08,2026-01-09,6054.17,5843.56,10,1,stop,green,-2106.0,-1.0
 BANKBARODA.NS,Financial Services,2026-01-06,2026-01-12,297.87,286.58,620,4,stop,green,-6995.0,-1.0
-THANGAMAYL.NS,Consumer Durables,2026-01-08,2026-01-12,3825.0,3521.63,15,2,stop,green,-4551.0,-1.0
 LTM.NS,Information Technology,2025-12-01,2026-01-20,6005.71,6005.71,21,35,stop,green,0.0,0.0
 PFOCUS.NS,Media Entertainment & Publication,2025-12-11,2026-01-20,208.0,208.0,571,27,stop,green,0.0,0.0
 ABCAPITAL.NS,Financial Services,2025-10-31,2026-01-28,326.95,348.3,166,60,time stop,green,3544.0,1.32
