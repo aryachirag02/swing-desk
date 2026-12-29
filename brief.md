@@ -1,13 +1,13 @@
-# Daily swing brief — 2026-12-29
+# Daily swing brief — 2026-12-28
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
-Nifty 25274.8 · 50DMA 24852.7 · 200DMA 24023.8 · 1M -1.3%
-**Breadth:** 41.9% of universe above 50-DMA (Selective) · A/D 184/307
+Nifty 25390.7 · 50DMA 24799.7 · 200DMA 24021.3 · 1M -1.9%
+**Breadth:** 44.2% of universe above 50-DMA (Selective) · A/D 248/248
 **Flows:** FII ₹+4,731 cr today (+1,654 cr 5-day) · DII ₹-2,094 cr
 
-**Indices:** NIFTY 50 25,274.8 (-0.5%) · BANK NIFTY 62,849.8 (-0.9%) · NIFTY PHARMA 31,700.6 (+0.5%) · FIN NIFTY 28,269.6 (-0.4%) · NIFTY REALTY 916.1 (-0.9%) · NIFTY METAL 11,313.7 (-0.6%)
+**Indices:** NIFTY 50 25,390.7 (+0.4%) · BANK NIFTY 63,391.8 (+0.7%) · NIFTY PHARMA 31,530.6 (+0.2%) · NIFTY MIDCAP 50 17,780.7 (+0.4%) · NIFTY INFRA 9,168.5 (+0.5%) · NIFTY REALTY 924.0 (+0.9%)
 
-**Index F&O (dip-buy):** NIFTY 50 RSI2=25 → no setup · BANK NIFTY RSI2=29 → no setup
+**Index F&O (dip-buy):** NIFTY 50 RSI2=46 → no setup · BANK NIFTY RSI2=83 → no setup
 
 ---
 # Market intelligence — 2026-12-16
@@ -15,34 +15,33 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Healthcare (+6.0%) · Automobile and Auto Components (+3.1%) · Fast Moving Consumer Goods (+1.6%) · Chemicals (-1.2%)
+**Leading sectors:** Healthcare (+6.1%) · Automobile and Auto Components (+2.8%) · Fast Moving Consumer Goods (+2.4%) · Chemicals (+0.7%)
 
-## ✅ Strong Buy (2)
-- **EMAMILTD** (Fast Moving Consumer Goods · Small cap) — score 96, Breakout — new 20-day high on 14.1× volume. Entry ₹432.8 · Stop ₹408.5 · Target ₹481.4 · Risk/sh ₹24.3
-- **DIVISLAB** (Healthcare · Large cap) — score 86, Breakout — new 20-day high on 1.5× volume. Entry ₹13253.0 · Stop ₹12660.6 · Target ₹14437.8 · Risk/sh ₹592.4
+## ✅ Strong Buy (1)
+- **TENNIND** (Automobile and Auto Components · Small cap) — score 84, Breakout — new 20-day high on 12.8× volume. Entry ₹523.2 · Stop ₹479.4 · Target ₹610.7 · Risk/sh ₹43.8
 
-## 🟢 Buy (1)
-- **TIMKEN** (Capital Goods · Small cap) — score 76, Breakout — new 20-day high on 1.9× volume. Entry ₹3297.4 · Stop ₹3140.4 · Target ₹3611.5 · Risk/sh ₹157.0
+## 🟢 Buy (0)
+- none today
 
 ## 📅 Results due soon (earnings gaps jump past stops — size down or wait)
-- **PHOENIXLTD** — 2027-01-28
 - **SONACOMS** — 2027-01-21
-- **360ONE** — 2027-01-14
-- **SUNPHARMA** — 2027-01-28
 - **LAURUSLABS** — 2027-01-22
+- **CIPLA** — 2027-01-21
+- **MANKIND** — 2027-01-26
 - **PPLPHARMA** — 2027-01-27
 - **ETERNAL** — 2027-01-21
+- **SYNGENE** — 2027-01-20
+- **360ONE** — 2027-01-14
 - **ICICIBANK** — 2027-01-14
-- **INDHOTEL** — 2027-01-14
-- **MANKIND** — 2027-01-26
-- **MSUMI** — 2027-01-28
-- **EXIDEIND** — 2027-01-28
-- **COFORGE** — 2027-01-21
-- **COROMANDEL** — 2027-01-28
 - **KOTAKBANK** — 2027-01-23
+- **BHEL** — 2027-01-19
+- **INDHOTEL** — 2027-01-14
+- **DRREDDY** — 2027-01-21
+- **GLAND** — 2027-01-27
+- **COFORGE** — 2027-01-21
 
-## 👀 Watchlist (127)
-PHOENIXLTD · ACUTAAS · ENDURANCE · AETHER · HONASA · MINDACORP · SONACOMS · ZYDUSLIFE · UNOMINDA · 360ONE · ANTHEM · ASTERDM · COHANCE · CRAFTSMAN · FRACTAL · ATHERENERG · AUROPHARMA · FORTIS · MEDANTA · RKFORGE · GLAXO · GLENMARK · MRF · PRIVISCL · SAILIFE …
+## 👀 Watchlist (130)
+SONACOMS · ACUTAAS · ENDURANCE · LAURUSLABS · ATHERENERG · ENGINERSIN · GLENMARK · HONASA · RKFORGE · EXIDEIND · PRIVISCL · AETHER · ANTHEM · BIOCON · CIPLA · DIVISLAB · ZYDUSLIFE · STARHEALTH · BSE · COHANCE · HAL · MINDACORP · SAILIFE · UNOMINDA · PHOENIXLTD …
 
 ## 📌 Position reminders (check Trade log tab)
 - **Exit** any holding whose score has dropped below 40; **Reduce** below 50.
