@@ -2,11 +2,11 @@
   "windows": {
     "train": [
       "2025-04-16",
-      "2026-06-23"
+      "2026-06-24"
     ],
     "validate": [
-      "2026-06-24",
-      "2026-12-24"
+      "2026-06-25",
+      "2026-12-29"
     ]
   },
   "params_used": {
@@ -15,51 +15,51 @@
     "TRAIL_ATR_MULT": 4.0
   },
   "train": {
-    "trades": 59,
-    "win_rate": 37.3,
-    "avg_win": 15583.0,
-    "avg_loss": -4097.0,
-    "profit_factor": 2.26,
-    "expectancy_R": 0.468,
-    "avg_hold_days": 23.9,
-    "total_return_pct": 23.3,
-    "annualized_pct": 19.7,
-    "max_drawdown_pct": -4.4
+    "trades": 54,
+    "win_rate": 44.4,
+    "avg_win": 15533.0,
+    "avg_loss": -4263.0,
+    "profit_factor": 2.91,
+    "expectancy_R": 0.842,
+    "avg_hold_days": 26.6,
+    "total_return_pct": 28.9,
+    "annualized_pct": 24.2,
+    "max_drawdown_pct": -3.9
   },
   "train_exit_breakdown": {
     "score decay": {
-      "n": 9,
-      "avg_R": -0.27
+      "n": 6,
+      "avg_R": -0.26
     },
     "stop": {
       "n": 37,
-      "avg_R": 0.51
+      "avg_R": 0.74
     },
     "stop (gap)": {
-      "n": 7,
-      "avg_R": -0.65
+      "n": 3,
+      "avg_R": -0.88
     },
     "time stop": {
-      "n": 6,
-      "avg_R": 2.66
+      "n": 8,
+      "avg_R": 2.78
     }
   },
   "validate": {
-    "trades": 15,
-    "win_rate": 26.7,
-    "avg_win": 8380.0,
-    "avg_loss": -4302.0,
-    "profit_factor": 0.71,
-    "expectancy_R": -0.259,
-    "avg_hold_days": 12.5,
-    "total_return_pct": 1.2,
-    "annualized_pct": 2.3,
-    "max_drawdown_pct": -5.0
+    "trades": 16,
+    "win_rate": 18.8,
+    "avg_win": 10393.0,
+    "avg_loss": -2586.0,
+    "profit_factor": 0.93,
+    "expectancy_R": -0.252,
+    "avg_hold_days": 13.1,
+    "total_return_pct": 2.3,
+    "annualized_pct": 4.6,
+    "max_drawdown_pct": -4.1
   },
   "validate_exit_breakdown": {
     "end of test": {
-      "n": 7,
-      "avg_R": 0.3
+      "n": 8,
+      "avg_R": 0.25
     },
     "stop": {
       "n": 8,
