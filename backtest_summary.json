@@ -16,32 +16,32 @@
   },
   "train": {
     "trades": 59,
-    "win_rate": 39.0,
-    "avg_win": 14991.0,
-    "avg_loss": -4119.0,
-    "profit_factor": 2.33,
-    "expectancy_R": 0.68,
-    "avg_hold_days": 24.2,
-    "total_return_pct": 23.9,
-    "annualized_pct": 20.2,
-    "max_drawdown_pct": -3.9
+    "win_rate": 37.3,
+    "avg_win": 15583.0,
+    "avg_loss": -4097.0,
+    "profit_factor": 2.26,
+    "expectancy_R": 0.468,
+    "avg_hold_days": 23.9,
+    "total_return_pct": 23.3,
+    "annualized_pct": 19.7,
+    "max_drawdown_pct": -4.4
   },
   "train_exit_breakdown": {
     "score decay": {
-      "n": 6,
-      "avg_R": -0.26
+      "n": 9,
+      "avg_R": -0.27
     },
     "stop": {
-      "n": 43,
-      "avg_R": 0.55
+      "n": 37,
+      "avg_R": 0.51
     },
     "stop (gap)": {
-      "n": 3,
-      "avg_R": -0.88
+      "n": 7,
+      "avg_R": -0.65
     },
     "time stop": {
-      "n": 7,
-      "avg_R": 2.99
+      "n": 6,
+      "avg_R": 2.66
     }
   },
   "validate": {

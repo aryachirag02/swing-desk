@@ -15,7 +15,7 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Fast Moving Consumer Goods (+8.8%) · Healthcare (+7.3%) · Automobile and Auto Components (+2.4%) · Chemicals (+1.9%)
+**Leading sectors:** Fast Moving Consumer Goods (+8.6%) · Healthcare (+7.3%) · Automobile and Auto Components (+2.4%) · Chemicals (+1.9%)
 
 ## ✅ Strong Buy (0)
 - none today
