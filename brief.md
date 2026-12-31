@@ -1,13 +1,13 @@
-# Daily swing brief — 2026-12-29
+# Daily swing brief — 2026-12-31
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
-Nifty 25274.8 · 50DMA 24852.7 · 200DMA 24023.8 · 1M -1.3%
-**Breadth:** 42.0% of universe above 50-DMA (Selective) · A/D 183/309
+Nifty 25309.9 · 50DMA 24937.6 · 200DMA 24033.4 · 1M -2.2%
+**Breadth:** 41.1% of universe above 50-DMA (Selective) · A/D 350/142
 **Flows:** FII ₹-369 cr today (+3,819 cr 5-day) · DII ₹+2,479 cr
 
-**Indices:** NIFTY 50 25,274.8 (-0.5%) · BANK NIFTY 62,849.8 (-0.9%) · NIFTY PHARMA 31,700.6 (+0.5%) · FIN NIFTY 28,269.6 (-0.4%) · NIFTY REALTY 916.1 (-0.9%) · NIFTY METAL 11,313.7 (-0.6%)
+**Indices:** NIFTY 50 25,309.9 (+0.9%) · BANK NIFTY 62,959.6 (+0.5%) · NIFTY PHARMA 31,290.4 (-1.0%) · NIFTY AUTO 28,129.7 (+1.5%) · NIFTY METAL 11,298.2 (+2.2%) · NIFTY PSU BANK 9,123.8 (+0.1%)
 
-**Index F&O (dip-buy):** NIFTY 50 RSI2=25 → no setup · BANK NIFTY RSI2=29 → no setup
+**Index F&O (dip-buy):** NIFTY 50 RSI2=63 → no setup · BANK NIFTY RSI2=60 → no setup
 
 ---
 # Market intelligence — 2026-12-16
@@ -15,34 +15,35 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Healthcare (+6.0%) · Automobile and Auto Components (+3.1%) · Fast Moving Consumer Goods (+1.6%) · Information Technology (-1.8%)
+**Leading sectors:** Healthcare (+5.1%) · Automobile and Auto Components (+3.5%) · Information Technology (-1.7%) · Consumer Services (-2.7%)
 
-## ✅ Strong Buy (2)
-- **EMAMILTD** (Fast Moving Consumer Goods · Small cap) — score 96, Breakout — new 20-day high on 14.1× volume. Entry ₹432.8 · Stop ₹408.5 · Target ₹481.4 · Risk/sh ₹24.3
-- **DIVISLAB** (Healthcare · Large cap) — score 86, Breakout — new 20-day high on 1.5× volume. Entry ₹13253.0 · Stop ₹12660.6 · Target ₹14437.8 · Risk/sh ₹592.4
+## ✅ Strong Buy (3)
+- **ICICIGI** (Financial Services · Mid cap) — score 86, Breakout — new 20-day high on 2.2× volume. Entry ₹1733.3 · Stop ₹1658.2 · Target ₹1883.6 · Risk/sh ₹75.1 · 📅 results 2027-01-13 — inside holding window
+- **JYOTICNC** (Capital Goods · Small cap) — score 82, Breakout — new 20-day high on 1.6× volume. Entry ₹1229.8 · Stop ₹1144.6 · Target ₹1400.2 · Risk/sh ₹85.2
+- **MRF** (Automobile and Auto Components · Mid cap) — score 80, Breakout — new 20-day high on 1.5× volume. Entry ₹135025.0 · Stop ₹131079.8 · Target ₹142915.4 · Risk/sh ₹3945.2
 
-## 🟢 Buy (1)
-- **TIMKEN** (Capital Goods · Small cap) — score 76, Breakout — new 20-day high on 1.9× volume. Entry ₹3297.4 · Stop ₹3140.4 · Target ₹3611.5 · Risk/sh ₹157.0
+## 🟢 Buy (0)
+- none today
 
 ## 📅 Results due soon (earnings gaps jump past stops — size down or wait)
-- **PHOENIXLTD** — 2027-01-28
 - **SONACOMS** — 2027-01-21
-- **360ONE** — 2027-01-14
-- **SUNPHARMA** — 2027-01-28
-- **COFORGE** — 2027-01-21
-- **LAURUSLABS** — 2027-01-22
+- **ICICIGI** — 2027-01-13
 - **PPLPHARMA** — 2027-01-27
-- **CYIENT** — 2027-01-28
-- **ETERNAL** — 2027-01-21
-- **ICICIBANK** — 2027-01-14
-- **INDHOTEL** — 2027-01-14
-- **LTTS** — 2027-01-19
-- **MANKIND** — 2027-01-26
-- **MSUMI** — 2027-01-28
+- **SUNPHARMA** — 2027-01-28
 - **EXIDEIND** — 2027-01-28
+- **PHOENIXLTD** — 2027-01-28
+- **COFORGE** — 2027-01-21
+- **ETERNAL** — 2027-01-21
+- **INDHOTEL** — 2027-01-14
+- **MANKIND** — 2027-01-26
+- **GLENMARK** — 2027-01-29
+- **BAJFINANCE** — 2027-01-27
+- **KOTAKBANK** — 2027-01-23
+- **MAXHEALTH** — 2027-01-28
+- **360ONE** — 2027-01-14
 
-## 👀 Watchlist (124)
-ACUTAAS · ENDURANCE · FRACTAL · PHOENIXLTD · HONASA · MINDACORP · SONACOMS · ZYDUSLIFE · UNOMINDA · ZENSARTECH · 360ONE · ANTHEM · ASTERDM · COHANCE · CRAFTSMAN · ATHERENERG · AUROPHARMA · FORTIS · MEDANTA · RKFORGE · GLAXO · GLENMARK · MRF · SAILIFE · TENNIND …
+## 👀 Watchlist (135)
+CRAFTSMAN · SONACOMS · CPPLUS · MINDACORP · TRENT · BIOCON · GABRIEL · PPLPHARMA · SANSERA · SUNPHARMA · EXIDEIND · GROWW · HONASA · PHOENIXLTD · IOC · BLS · COFORGE · ETERNAL · MEDANTA · UNOMINDA · DIVISLAB · EICHERMOT · FRACTAL · INDHOTEL · MANKIND …
 
 ## 📌 Position reminders (check Trade log tab)
 - **Exit** any holding whose score has dropped below 40; **Reduce** below 50.

@@ -1,12 +1,12 @@
 {
   "windows": {
     "train": [
-      "2025-04-16",
-      "2026-06-24"
+      "2025-04-17",
+      "2026-06-29"
     ],
     "validate": [
-      "2026-06-25",
-      "2026-12-29"
+      "2026-06-30",
+      "2026-12-31"
     ]
   },
   "params_used": {
@@ -15,55 +15,55 @@
     "TRAIL_ATR_MULT": 4.0
   },
   "train": {
-    "trades": 62,
-    "win_rate": 37.1,
-    "avg_win": 15451.0,
-    "avg_loss": -3867.0,
-    "profit_factor": 2.36,
-    "expectancy_R": 0.495,
-    "avg_hold_days": 23.5,
-    "total_return_pct": 24.7,
-    "annualized_pct": 20.7,
-    "max_drawdown_pct": -3.8
+    "trades": 55,
+    "win_rate": 45.5,
+    "avg_win": 19296.0,
+    "avg_loss": -3907.0,
+    "profit_factor": 4.12,
+    "expectancy_R": 0.897,
+    "avg_hold_days": 27.0,
+    "total_return_pct": 40.9,
+    "annualized_pct": 33.9,
+    "max_drawdown_pct": -4.3
   },
   "train_exit_breakdown": {
     "score decay": {
-      "n": 8,
-      "avg_R": -0.22
+      "n": 5,
+      "avg_R": -0.15
     },
     "stop": {
-      "n": 43,
-      "avg_R": 0.3
+      "n": 36,
+      "avg_R": 0.77
     },
     "stop (gap)": {
-      "n": 3,
-      "avg_R": -0.93
+      "n": 5,
+      "avg_R": -0.97
     },
     "time stop": {
-      "n": 8,
-      "avg_R": 2.77
+      "n": 9,
+      "avg_R": 3.02
     }
   },
   "validate": {
-    "trades": 16,
-    "win_rate": 18.8,
-    "avg_win": 10393.0,
-    "avg_loss": -2586.0,
+    "trades": 17,
+    "win_rate": 23.5,
+    "avg_win": 10614.0,
+    "avg_loss": -3527.0,
     "profit_factor": 0.93,
-    "expectancy_R": -0.252,
-    "avg_hold_days": 13.1,
-    "total_return_pct": 2.3,
-    "annualized_pct": 4.6,
+    "expectancy_R": -0.298,
+    "avg_hold_days": 12.6,
+    "total_return_pct": 2.1,
+    "annualized_pct": 4.3,
     "max_drawdown_pct": -4.1
   },
   "validate_exit_breakdown": {
     "end of test": {
-      "n": 8,
-      "avg_R": 0.25
+      "n": 6,
+      "avg_R": 0.66
     },
     "stop": {
-      "n": 8,
-      "avg_R": -0.75
+      "n": 11,
+      "avg_R": -0.82
     }
   }
 }

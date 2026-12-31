@@ -25,10 +25,10 @@ ABSLAMC.NS,Aditya Birla Sun Life AMC Ltd.,Financial Services,Small
 CPPLUS.NS,Aditya Infotech Ltd.,Capital Goods,Small
 AEGISLOG.NS,Aegis Logistics Ltd.,Oil Gas & Consumable Fuels,Small
 AEGISVOPAK.NS,Aegis Vopak Terminals Ltd.,Oil Gas & Consumable Fuels,Small
+AETHER.NS,Aether Industries Ltd.,Chemicals,Small
 AFCONS.NS,Afcons Infrastructure Ltd.,Construction,Small
 AFFLE.NS,Affle 3i Ltd.,Information Technology,Small
 AJANTPHARM.NS,Ajanta Pharmaceuticals Ltd.,Healthcare,Mid
-ALKEM.NS,Alkem Laboratories Ltd.,Healthcare,Mid
 ABDL.NS,Allied Blenders and Distillers Ltd.,Fast Moving Consumer Goods,Small
 ARE&M.NS,Amara Raja Energy & Mobility Ltd.,Automobile and Auto Components,Small
 AMBER.NS,Amber Enterprises India Ltd.,Consumer Durables,Small
@@ -141,6 +141,7 @@ DEEPAKFERT.NS,Deepak Fertilisers & Petrochemicals Corp. Ltd.,Chemicals,Small
 DEEPAKNTR.NS,Deepak Nitrite Ltd.,Chemicals,Small
 DELHIVERY.NS,Delhivery Ltd.,Services,Small
 DEVYANI.NS,Devyani International Ltd.,Consumer Services,Small
+DHOOTTRANS.NS,Dhoot Transmission Ltd.,Automobile and Auto Components,Small
 DIVISLAB.NS,Divi's Laboratories Ltd.,Healthcare,Large
 DIXON.NS,Dixon Technologies (India) Ltd.,Consumer Durables,Mid
 LALPATHLAB.NS,Dr. Lal Path Labs Ltd.,Healthcare,Small
@@ -198,7 +199,6 @@ HDBFS.NS,HDB Financial Services Ltd.,Financial Services,Mid
 HDFCAMC.NS,HDFC Asset Management Company Ltd.,Financial Services,Large
 HDFCBANK.NS,HDFC Bank Ltd.,Financial Services,Large
 HDFCLIFE.NS,HDFC Life Insurance Company Ltd.,Financial Services,Large
-HEGAM.NS,HEG Advanced Materials Ltd.,Capital Goods,Small
 HFCL.NS,HFCL Ltd.,Telecommunication,Small
 HAVELLS.NS,Havells India Ltd.,Consumer Durables,Mid
 HEROMOTOCO.NS,Hero MotoCorp Ltd.,Automobile and Auto Components,Mid
