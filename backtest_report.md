@@ -2,16 +2,16 @@
 
 ## Train window (2025-04-17 to 2026-06-29)
 
-- **trades**: 55
-- **win rate**: 45.5
-- **avg win**: 19296.0
-- **avg loss**: -3907.0
-- **profit factor**: 4.12
-- **expectancy R**: 0.897
-- **avg hold days**: 27.0
-- **total return pct**: 40.9
-- **annualized pct**: 33.9
-- **max drawdown pct**: -4.3
+- **trades**: 60
+- **win rate**: 38.3
+- **avg win**: 14987.0
+- **avg loss**: -4003.0
+- **profit factor**: 2.33
+- **expectancy R**: 0.674
+- **avg hold days**: 23.9
+- **total return pct**: 24.0
+- **annualized pct**: 20.1
+- **max drawdown pct**: -3.9
 
 ## Validate window (2026-06-30 to 2026-12-31)
 

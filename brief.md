@@ -2,8 +2,8 @@
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
 Nifty 25309.9 · 50DMA 24937.6 · 200DMA 24033.4 · 1M -2.2%
-**Breadth:** 41.1% of universe above 50-DMA (Selective) · A/D 350/142
-**Flows:** FII ₹-369 cr today (+3,819 cr 5-day) · DII ₹+2,479 cr
+**Breadth:** 41.2% of universe above 50-DMA (Selective) · A/D 351/142
+**Flows:** FII ₹+1,493 cr today (+5,297 cr 5-day) · DII ₹+1,282 cr
 
 **Indices:** NIFTY 50 25,309.9 (+0.9%) · BANK NIFTY 62,959.6 (+0.5%) · NIFTY PHARMA 31,290.4 (-1.0%) · NIFTY AUTO 28,129.7 (+1.5%) · NIFTY METAL 11,298.2 (+2.2%) · NIFTY PSU BANK 9,123.8 (+0.1%)
 
@@ -15,7 +15,7 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Healthcare (+5.1%) · Automobile and Auto Components (+3.5%) · Information Technology (-1.7%) · Consumer Services (-2.7%)
+**Leading sectors:** Healthcare (+5.0%) · Automobile and Auto Components (+3.5%) · Information Technology (-1.7%) · Consumer Services (-2.7%)
 
 ## ✅ Strong Buy (3)
 - **ICICIGI** (Financial Services · Mid cap) — score 86, Breakout — new 20-day high on 2.2× volume. Entry ₹1733.3 · Stop ₹1658.2 · Target ₹1883.6 · Risk/sh ₹75.1 · 📅 results 2027-01-13 — inside holding window
@@ -42,7 +42,7 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 - **MAXHEALTH** — 2027-01-28
 - **360ONE** — 2027-01-14
 
-## 👀 Watchlist (135)
+## 👀 Watchlist (136)
 CRAFTSMAN · SONACOMS · CPPLUS · MINDACORP · TRENT · BIOCON · GABRIEL · PPLPHARMA · SANSERA · SUNPHARMA · EXIDEIND · GROWW · HONASA · PHOENIXLTD · IOC · BLS · COFORGE · ETERNAL · MEDANTA · UNOMINDA · DIVISLAB · EICHERMOT · FRACTAL · INDHOTEL · MANKIND …
 
 ## 📌 Position reminders (check Trade log tab)
