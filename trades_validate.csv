@@ -1,17 +1,18 @@
 ticker,sector,entry_date,exit_date,entry,exit,qty,bars,reason,regime,pnl,r_mult
 CUPID.NS,Fast Moving Consumer Goods,2026-11-13,2026-11-17,388.9,357.3,324,2,stop,green,-10238.0,-1.0
 MSUMI.NS,Automobile and Auto Components,2026-11-20,2026-12-11,41.75,39.55,5,14,stop,green,-11.0,-1.0
+TRIDENT.NS,Textiles,2026-12-11,2026-12-16,27.72,25.8,7,3,stop,green,-13.0,-1.0
 EMCURE.NS,Healthcare,2026-11-13,2026-12-17,2325.0,2164.6,63,23,stop,green,-10106.0,-1.0
 ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-17,295.15,295.15,644,21,stop,green,0.0,0.0
 PRESTIGE.NS,Realty,2026-11-13,2026-12-18,1687.4,1687.4,93,24,stop,green,0.0,0.0
 PHOENIXLTD.NS,Realty,2026-11-13,2026-12-21,2300.0,2166.81,76,25,stop,green,-10123.0,-1.0
 DOMS.NS,Fast Moving Consumer Goods,2026-12-21,2026-12-23,2519.0,2345.82,4,2,stop,green,-693.0,-1.0
 LTTS.NS,Information Technology,2026-12-23,2026-12-28,4715.0,4457.97,2,2,stop,green,-514.0,-1.0
-DLF.NS,Realty,2026-11-13,2026-12-29,767.0,780.0,269,30,end of test,green,3497.0,0.34
-HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-29,504.75,565.5,278,29,end of test,green,16888.0,1.66
-TRIDENT.NS,Textiles,2026-12-10,2026-12-29,25.3,24.33,1,12,end of test,green,-1.0,-0.63
-GLENMARK.NS,Healthcare,2026-12-17,2026-12-29,3113.0,3312.9,54,7,end of test,green,10795.0,1.06
-ASTERDM.NS,Healthcare,2026-12-17,2026-12-29,870.0,867.0,182,7,end of test,green,-546.0,-0.06
-ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-29,2171.6,2160.0,72,6,end of test,green,-835.0,-0.08
-MEDANTA.NS,Healthcare,2026-12-21,2026-12-29,1610.0,1606.4,96,5,end of test,green,-346.0,-0.03
-BELRISE.NS,Automobile and Auto Components,2026-12-28,2026-12-29,294.0,287.73,32,1,end of test,green,-201.0,-0.29
+ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-31,2171.6,2028.44,72,8,stop,green,-10308.0,-1.0
+BELRISE.NS,Automobile and Auto Components,2026-12-28,2026-12-31,294.0,272.49,32,3,stop,green,-688.0,-1.0
+DLF.NS,Realty,2026-11-13,2026-12-31,767.0,788.15,269,32,end of test,green,5689.0,0.56
+HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-31,504.75,582.0,277,31,end of test,green,21398.0,2.12
+GLENMARK.NS,Healthcare,2026-12-17,2026-12-31,3113.0,3361.3,54,9,end of test,green,13408.0,1.32
+ASTERDM.NS,Healthcare,2026-12-17,2026-12-31,870.0,857.7,182,9,end of test,green,-2239.0,-0.23
+MEDANTA.NS,Healthcare,2026-12-21,2026-12-31,1610.0,1600.4,96,7,end of test,green,-922.0,-0.09
+SONACOMS.NS,Automobile and Auto Components,2026-12-31,2026-12-31,1021.0,1034.0,151,0,end of test,green,1963.0,0.25
