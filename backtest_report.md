@@ -1,27 +1,27 @@
 # Backtest report
 
-## Train window (2025-04-17 to 2026-06-25)
+## Train window (2025-04-21 to 2026-06-30)
 
-- **trades**: 60
-- **win rate**: 38.3
-- **avg win**: 14987.0
-- **avg loss**: -4003.0
-- **profit factor**: 2.33
-- **expectancy R**: 0.674
-- **avg hold days**: 23.9
-- **total return pct**: 24.0
-- **annualized pct**: 20.1
-- **max drawdown pct**: -3.9
+- **trades**: 58
+- **win rate**: 39.7
+- **avg win**: 22211.0
+- **avg loss**: -3771.0
+- **profit factor**: 3.87
+- **expectancy R**: 0.676
+- **avg hold days**: 23.8
+- **total return pct**: 42.3
+- **annualized pct**: 35.0
+- **max drawdown pct**: -4.6
 
-## Validate window (2026-06-29 to 2026-12-30)
+## Validate window (2026-07-01 to 2027-01-01)
 
-- **trades**: 16
-- **win rate**: 18.8
-- **avg win**: 12253.0
-- **avg loss**: -3007.0
-- **profit factor**: 0.94
-- **expectancy R**: -0.304
-- **avg hold days**: 13.0
-- **total return pct**: 2.3
-- **annualized pct**: 4.5
-- **max drawdown pct**: -4.1
+- **trades**: 21
+- **win rate**: 28.6
+- **avg win**: 7736.0
+- **avg loss**: -5094.0
+- **profit factor**: 0.61
+- **expectancy R**: -0.31
+- **avg hold days**: 10.9
+- **total return pct**: -0.6
+- **annualized pct**: -1.1
+- **max drawdown pct**: -6.6

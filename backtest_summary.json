@@ -1,12 +1,12 @@
 {
   "windows": {
     "train": [
-      "2025-04-17",
-      "2026-06-25"
+      "2025-04-21",
+      "2026-06-30"
     ],
     "validate": [
-      "2026-06-29",
-      "2026-12-30"
+      "2026-07-01",
+      "2027-01-01"
     ]
   },
   "params_used": {
@@ -15,55 +15,55 @@
     "TRAIL_ATR_MULT": 4.0
   },
   "train": {
-    "trades": 60,
-    "win_rate": 38.3,
-    "avg_win": 14987.0,
-    "avg_loss": -4003.0,
-    "profit_factor": 2.33,
-    "expectancy_R": 0.674,
-    "avg_hold_days": 23.9,
-    "total_return_pct": 24.0,
-    "annualized_pct": 20.1,
-    "max_drawdown_pct": -3.9
+    "trades": 58,
+    "win_rate": 39.7,
+    "avg_win": 22211.0,
+    "avg_loss": -3771.0,
+    "profit_factor": 3.87,
+    "expectancy_R": 0.676,
+    "avg_hold_days": 23.8,
+    "total_return_pct": 42.3,
+    "annualized_pct": 35.0,
+    "max_drawdown_pct": -4.6
   },
   "train_exit_breakdown": {
     "score decay": {
-      "n": 6,
-      "avg_R": -0.26
+      "n": 7,
+      "avg_R": -0.14
     },
     "stop": {
-      "n": 43,
-      "avg_R": 0.58
+      "n": 40,
+      "avg_R": 0.55
     },
     "stop (gap)": {
       "n": 4,
-      "avg_R": -0.96
+      "avg_R": -0.92
     },
     "time stop": {
       "n": 7,
-      "avg_R": 2.99
+      "avg_R": 3.15
     }
   },
   "validate": {
-    "trades": 16,
-    "win_rate": 18.8,
-    "avg_win": 12253.0,
-    "avg_loss": -3007.0,
-    "profit_factor": 0.94,
-    "expectancy_R": -0.304,
-    "avg_hold_days": 13.0,
-    "total_return_pct": 2.3,
-    "annualized_pct": 4.5,
-    "max_drawdown_pct": -4.1
+    "trades": 21,
+    "win_rate": 28.6,
+    "avg_win": 7736.0,
+    "avg_loss": -5094.0,
+    "profit_factor": 0.61,
+    "expectancy_R": -0.31,
+    "avg_hold_days": 10.9,
+    "total_return_pct": -0.6,
+    "annualized_pct": -1.1,
+    "max_drawdown_pct": -6.6
   },
   "validate_exit_breakdown": {
     "end of test": {
-      "n": 7,
-      "avg_R": 0.3
+      "n": 9,
+      "avg_R": 0.39
     },
     "stop": {
-      "n": 9,
-      "avg_R": -0.78
+      "n": 12,
+      "avg_R": -0.83
     }
   }
 }
