@@ -1,17 +1,22 @@
 ticker,sector,entry_date,exit_date,entry,exit,qty,bars,reason,regime,pnl,r_mult
 CUPID.NS,Fast Moving Consumer Goods,2026-11-13,2026-11-17,388.9,357.3,324,2,stop,green,-10238.0,-1.0
-MSUMI.NS,Automobile and Auto Components,2026-11-20,2026-12-11,41.75,39.55,4,14,stop,green,-9.0,-1.0
-TRIDENT.NS,Textiles,2026-12-11,2026-12-16,27.72,25.8,6,3,stop,green,-12.0,-1.0
+MSUMI.NS,Automobile and Auto Components,2026-11-20,2026-12-11,41.75,39.55,6,14,stop,green,-13.0,-1.0
+TRIDENT.NS,Textiles,2026-12-11,2026-12-16,27.72,25.8,8,3,stop,green,-15.0,-1.0
 EMCURE.NS,Healthcare,2026-11-13,2026-12-17,2325.0,2164.6,63,23,stop,green,-10106.0,-1.0
-ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-17,295.15,295.15,645,21,stop,green,0.0,0.0
+ITC.NS,Fast Moving Consumer Goods,2026-11-17,2026-12-17,295.15,295.15,643,21,stop,green,0.0,0.0
 PRESTIGE.NS,Realty,2026-11-13,2026-12-18,1687.4,1687.4,93,24,stop,green,0.0,0.0
 PHOENIXLTD.NS,Realty,2026-11-13,2026-12-21,2300.0,2166.81,76,25,stop,green,-10123.0,-1.0
-DOMS.NS,Fast Moving Consumer Goods,2026-12-21,2026-12-23,2519.0,2345.82,4,2,stop,green,-693.0,-1.0
-LTTS.NS,Information Technology,2026-12-23,2026-12-28,4715.0,4457.97,2,2,stop,green,-514.0,-1.0
-DLF.NS,Realty,2026-11-13,2026-12-30,767.0,773.3,269,31,end of test,green,1695.0,0.17
-HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2026-12-30,504.75,572.95,277,30,end of test,green,18891.0,1.87
-GLENMARK.NS,Healthcare,2026-12-17,2026-12-30,3113.0,3412.5,54,8,end of test,green,16173.0,1.59
-ASTERDM.NS,Healthcare,2026-12-17,2026-12-30,870.0,868.2,182,8,end of test,green,-328.0,-0.03
-ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-30,2171.6,2100.0,72,7,end of test,green,-5155.0,-0.5
-MEDANTA.NS,Healthcare,2026-12-21,2026-12-30,1610.0,1596.2,96,6,end of test,green,-1325.0,-0.13
-BELRISE.NS,Automobile and Auto Components,2026-12-28,2026-12-30,294.0,276.01,33,2,end of test,green,-594.0,-0.84
+DOMS.NS,Fast Moving Consumer Goods,2026-12-21,2026-12-23,2519.0,2345.82,59,2,stop,green,-10218.0,-1.0
+LTTS.NS,Information Technology,2026-12-23,2026-12-28,4715.0,4457.97,32,2,stop,green,-8225.0,-1.0
+BOSCHLTD.NS,Automobile and Auto Components,2026-12-24,2026-12-28,3075.0,2856.96,1,1,stop,green,-218.0,-1.0
+ATHERENERG.NS,Automobile and Auto Components,2026-12-18,2026-12-31,2171.6,2028.44,72,8,stop,green,-10308.0,-1.0
+BELRISE.NS,Automobile and Auto Components,2026-12-28,2026-12-31,294.0,272.49,468,3,stop,green,-10068.0,-1.0
+DLF.NS,Realty,2026-11-13,2027-01-01,767.0,780.0,269,33,end of test,green,3497.0,0.34
+HONASA.NS,Fast Moving Consumer Goods,2026-11-16,2027-01-01,504.75,604.8,277,32,end of test,green,27714.0,2.74
+GLENMARK.NS,Healthcare,2026-12-17,2027-01-01,3113.0,3374.7,54,10,end of test,green,14132.0,1.39
+ASTERDM.NS,Healthcare,2026-12-17,2027-01-01,870.0,843.35,181,10,end of test,green,-4824.0,-0.5
+ZYDUSLIFE.NS,Healthcare,2026-12-18,2027-01-01,1340.0,1303.0,1,9,end of test,green,-37.0,-0.52
+TENNIND.NS,Automobile and Auto Components,2026-12-29,2027-01-01,508.0,516.35,16,3,end of test,green,134.0,0.19
+SONACOMS.NS,Automobile and Auto Components,2026-12-31,2027-01-01,1021.0,1025.3,190,1,end of test,green,817.0,0.08
+CRAFTSMAN.NS,Automobile and Auto Components,2026-12-31,2027-01-01,14190.0,13788.0,5,1,end of test,green,-2010.0,-0.43
+AETHER.NS,Chemicals,2026-12-31,2027-01-01,2119.7,2150.5,4,1,end of test,green,123.0,0.2
