@@ -1,6 +1,6 @@
 ticker,sector,entry_date,exit_date,entry,exit,qty,bars,reason,regime,pnl,r_mult
 LTF.NS,Financial Services,2025-04-24,2025-04-28,175.35,158.5,908,2,stop (gap),green,-15303.0,-1.53
-GODFRYPHLP.NS,Fast Moving Consumer Goods,2025-04-24,2025-05-09,2601.28,2585.12,46,10,stop (gap),green,-743.0,-0.08
+GODFRYPHLP.NS,Fast Moving Consumer Goods,2025-04-24,2025-05-09,2601.28,2585.13,46,10,stop (gap),green,-743.0,-0.08
 UNITDSPR.NS,Fast Moving Consumer Goods,2025-04-24,2025-05-09,1556.46,1483.42,137,10,stop,green,-10007.0,-1.0
 JKCEMENT.NS,Construction Materials,2025-04-25,2025-05-09,5229.9,4889.98,8,9,stop (gap),green,-2719.0,-1.04
 CRAFTSMAN.NS,Automobile and Auto Components,2025-05-13,2025-06-12,5069.54,5248.17,1,22,score decay,green,179.0,0.38
@@ -23,7 +23,7 @@ KIMS.NS,Healthcare,2025-07-25,2025-07-31,786.05,740.0,1,4,stop (gap),green,-46.0
 KPRMILL.NS,Textiles,2025-05-09,2025-08-01,1141.9,1061.9,98,60,score decay,green,-7841.0,-0.8
 GALLANTT.NS,Capital Goods,2025-06-24,2025-08-14,523.15,686.27,68,37,stop,green,11092.0,3.46
 ECLERX.NS,Services,2025-07-18,2025-09-24,1846.51,2031.91,97,46,stop,green,17984.0,1.58
-DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.68,2264.32,117,45,stop,green,895.0,0.08
+DALBHARAT.NS,Construction Materials,2025-07-22,2025-09-25,2256.67,2264.33,117,45,stop,green,895.0,0.08
 HDFCAMC.NS,Financial Services,2025-07-17,2025-10-01,2633.65,2718.3,66,52,score decay,green,5587.0,0.71
 FORTIS.NS,Healthcare,2025-07-25,2025-10-23,843.46,1048.34,272,60,time stop,green,55728.0,4.94
 MCX.NS,Financial Services,2025-10-14,2025-10-24,1798.39,1798.39,128,7,stop,green,0.0,0.0
