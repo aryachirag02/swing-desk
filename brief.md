@@ -1,13 +1,13 @@
-# Daily swing brief — 2027-01-01
+# Daily swing brief — 2026-12-31
 
 **Market regime:** 🟢 **GREEN** — Full position size — trend supports new buys
-Nifty 25275.5 · 50DMA 24985.4 · 200DMA 24038.4 · 1M -1.5%
-**Breadth:** 40.6% of universe above 50-DMA (Selective) · A/D 248/245
+Nifty 25309.9 · 50DMA 24937.6 · 200DMA 24033.4 · 1M -2.2%
+**Breadth:** 41.5% of universe above 50-DMA (Selective) · A/D 352/143
 **Flows:** FII ₹-684 cr today (+6,469 cr 5-day) · DII ₹-1,216 cr
 
-**Indices:** NIFTY 50 25,275.5 (-0.1%) · BANK NIFTY 62,838.0 (-0.2%) · NIFTY PHARMA 31,212.9 (-0.2%) · NIFTY AUTO 28,273.2 (+0.5%) · NIFTY PSU BANK 9,036.3 (-1.0%) · NIFTY METAL 11,207.8 (-0.8%)
+**Indices:** NIFTY 50 25,309.9 (+0.9%) · BANK NIFTY 62,959.6 (+0.5%) · NIFTY PHARMA 31,290.4 (-1.0%) · NIFTY AUTO 28,129.7 (+1.5%) · NIFTY METAL 11,298.2 (+2.2%) · NIFTY PSU BANK 9,123.8 (+0.1%)
 
-**Index F&O (dip-buy):** NIFTY 50 RSI2=54 → no setup · BANK NIFTY RSI2=43 → no setup
+**Index F&O (dip-buy):** NIFTY 50 RSI2=63 → no setup · BANK NIFTY RSI2=60 → no setup
 
 ---
 # Market intelligence — 2026-12-16
@@ -15,38 +15,35 @@ _Claude web-research on the day's 31 quant-flagged movers. Research assistance, 
 
 
 
-**Leading sectors:** Healthcare (+4.3%) · Automobile and Auto Components (+4.0%) · Information Technology (-0.0%) · Chemicals (-2.7%)
+**Leading sectors:** Healthcare (+5.0%) · Automobile and Auto Components (+3.4%) · Information Technology (-1.7%) · Consumer Services (-2.6%)
 
-## ✅ Strong Buy (6)
-- **EICHERMOT** (Automobile and Auto Components · Large cap) — score 94, Breakout — new 20-day high on 3.3× volume. Entry ₹8846.0 · Stop ₹8466.3 · Target ₹9605.5 · Risk/sh ₹379.7
-- **AFFLE** (Information Technology · Small cap) — score 88, Breakout — new 20-day high on 5.5× volume. Entry ₹1681.1 · Stop ₹1545.4 · Target ₹1952.5 · Risk/sh ₹135.7
-- **FORCEMOT** (Automobile and Auto Components · Small cap) — score 87, Breakout — new 20-day high on 1.5× volume. Entry ₹28100.0 · Stop ₹26373.0 · Target ₹31554.1 · Risk/sh ₹1727.0
-- **MEESHO** (Consumer Services · Mid cap) — score 84, Breakout — new 20-day high on 2.7× volume. Entry ₹289.1 · Stop ₹266.7 · Target ₹334.0 · Risk/sh ₹22.4
-- **RKFORGE** (Automobile and Auto Components · Small cap) — score 84, Breakout — new 20-day high on 1.4× volume. Entry ₹939.2 · Stop ₹873.3 · Target ₹1070.8 · Risk/sh ₹65.8
-- **URBANCO** (Consumer Services · Small cap) — score 82, Breakout — new 20-day high on 1.9× volume. Entry ₹212.6 · Stop ₹194.3 · Target ₹249.3 · Risk/sh ₹18.3
+## ✅ Strong Buy (3)
+- **ICICIGI** (Financial Services · Mid cap) — score 86, Breakout — new 20-day high on 2.2× volume. Entry ₹1733.3 · Stop ₹1658.2 · Target ₹1883.6 · Risk/sh ₹75.1 · 📅 results 2027-01-13 — inside holding window
+- **JYOTICNC** (Capital Goods · Small cap) — score 82, Breakout — new 20-day high on 1.6× volume. Entry ₹1229.8 · Stop ₹1144.6 · Target ₹1400.2 · Risk/sh ₹85.2
+- **MRF** (Automobile and Auto Components · Mid cap) — score 80, Breakout — new 20-day high on 1.5× volume. Entry ₹135025.0 · Stop ₹131079.8 · Target ₹142915.4 · Risk/sh ₹3945.2
 
 ## 🟢 Buy (0)
 - none today
 
 ## 📅 Results due soon (earnings gaps jump past stops — size down or wait)
-- **PPLPHARMA** — 2027-01-27
 - **SONACOMS** — 2027-01-21
-- **SUNPHARMA** — 2027-01-28
-- **PHOENIXLTD** — 2027-01-28
-- **STARHEALTH** — 2027-01-29
-- **COFORGE** — 2027-01-21
-- **MANKIND** — 2027-01-26
-- **MCX** — 2027-01-21
-- **360ONE** — 2027-01-14
-- **BAJFINANCE** — 2027-01-27
-- **ETERNAL** — 2027-01-21
 - **ICICIGI** — 2027-01-13
-- **CYIENT** — 2027-01-28
+- **PPLPHARMA** — 2027-01-27
+- **SUNPHARMA** — 2027-01-28
 - **EXIDEIND** — 2027-01-28
-- **PERSISTENT** — 2027-01-19
+- **PHOENIXLTD** — 2027-01-28
+- **COFORGE** — 2027-01-21
+- **ETERNAL** — 2027-01-21
+- **INDHOTEL** — 2027-01-14
+- **MANKIND** — 2027-01-26
+- **GLENMARK** — 2027-01-29
+- **BAJFINANCE** — 2027-01-27
+- **MAXHEALTH** — 2027-01-28
+- **360ONE** — 2027-01-14
+- **KOTAKBANK** — 2027-01-23
 
-## 👀 Watchlist (127)
-CRAFTSMAN · PPLPHARMA · AETHER · SONACOMS · TRENT · BEML · GABRIEL · MEDANTA · SUNPHARMA · MOTILALOFS · ENDURANCE · GROWW · NYKAA · PHOENIXLTD · POLICYBZR · IOC · STARHEALTH · ATHERENERG · BELRISE · COFORGE · DIVISLAB · EMAMILTD · FLUOROCHEM · MANKIND · MCX …
+## 👀 Watchlist (137)
+CRAFTSMAN · SONACOMS · CPPLUS · MINDACORP · TRENT · BIOCON · GABRIEL · PPLPHARMA · SANSERA · SUNPHARMA · EXIDEIND · GROWW · HONASA · PHOENIXLTD · IOC · BLS · COFORGE · ETERNAL · MEDANTA · UNOMINDA · DIVISLAB · EICHERMOT · FRACTAL · INDHOTEL · MANKIND …
 
 ## 📌 Position reminders (check Trade log tab)
 - **Exit** any holding whose score has dropped below 40; **Reduce** below 50.
